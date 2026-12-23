@@ -128,6 +128,26 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
     }
     .no-scrollbar::-webkit-scrollbar { display: none; }
     .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+    .apple-glass-dock {
+      background: linear-gradient(135deg, rgba(255, 255, 255, 0.34) 0%, rgba(255, 255, 255, 0.14) 100%);
+      backdrop-filter: blur(12px) saturate(180%);
+      -webkit-backdrop-filter: blur(12px) saturate(180%);
+      border: 1px solid rgba(255, 255, 255, 0.75);
+      box-shadow:
+        inset 0 1.5px 1px rgba(255, 255, 255, 0.92),
+        inset 0 -1px 1px rgba(11, 42, 74, 0.08),
+        0 24px 48px -12px rgba(11, 42, 74, 0.28),
+        0 10px 22px -6px rgba(11, 42, 74, 0.14);
+    }
+    .apple-glass-input {
+      background: rgba(255, 255, 255, 0.46);
+      backdrop-filter: blur(8px) saturate(160%);
+      -webkit-backdrop-filter: blur(8px) saturate(160%);
+      border: 1px solid rgba(255, 255, 255, 0.85);
+      box-shadow:
+        inset 0 1px 1px rgba(255, 255, 255, 0.92),
+        0 4px 14px rgba(11, 42, 74, 0.08);
+    }
   </style>
 </head>
 <body class="bg-gray-50 text-on-surface antialiased min-h-screen">
@@ -862,34 +882,34 @@ if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
         <p class="font-caption text-caption text-gray-200" data-design-text-token="caption">© Seoul AI Foundation. All rights reserved.</p>
       </footer>
 
-      <!-- Floating AI Search Bar (Always Fixed Near Bottom of Viewport, Responsive Mobile & Desktop) -->
+      <!-- Floating AI Search Bar (Always Fixed Near Bottom of Viewport, Apple Glassmorphism) -->
       <div class="fixed bottom-4 lg:bottom-9 left-0 right-0 z-40 pointer-events-none">
         <div class="w-full max-w-[1440px] mx-auto flex">
           <div id="floating-search-spacer" class="hidden lg:block w-[280px] shrink-0 transition-[width] duration-300 ease-[cubic-bezier(0.2,0,0,1)]" aria-hidden="true"></div>
           <div class="flex-1 min-w-0 px-4 lg:px-xl flex justify-center">
-            <div class="w-full max-w-[860px] bg-primary-tint/95 backdrop-blur-md border border-primary/35 rounded-2xl p-sm lg:p-md shadow-[0_22px_50px_-8px_rgba(11,42,74,0.34),0_10px_22px_-6px_rgba(11,42,74,0.20)] ring-1 ring-navy/10 pointer-events-auto flex flex-col items-center gap-sm">
+            <div class="w-full max-w-[860px] apple-glass-dock rounded-3xl p-sm lg:p-md pointer-events-auto flex flex-col items-center gap-sm">
               <!-- Example Question Chips: Horizontal Scroll on Mobile, Centered Row on Desktop -->
               <div class="w-full flex items-center gap-xs lg:gap-sm overflow-x-auto no-scrollbar lg:flex-wrap lg:justify-center">
-                <button type="button" onclick="setWorkspaceQuestion(this)" class="shrink-0 min-h-[40px] lg:min-h-0 px-md py-xs rounded-full bg-surface border border-outline text-navy font-label text-label-sm hover:border-primary hover:bg-primary-tint transition-colors duration-state-change inline-flex items-center gap-xs shadow-sm whitespace-nowrap">
+                <button type="button" onclick="setWorkspaceQuestion(this)" class="shrink-0 min-h-[40px] lg:min-h-0 px-md py-xs rounded-full bg-surface/65 backdrop-blur-md border border-surface/90 text-navy font-label text-label-sm hover:bg-surface/95 hover:border-primary/40 transition-colors duration-state-change inline-flex items-center gap-xs shadow-sm whitespace-nowrap">
                   <span class="material-symbols-outlined text-[14px] lg:text-[15px] text-navy">auto_awesome</span>
                   <span data-design-text-token="label-sm">가까운 AI 교육 어디서 받아요?</span>
                 </button>
-                <button type="button" onclick="setWorkspaceQuestion(this)" class="shrink-0 min-h-[40px] lg:min-h-0 px-md py-xs rounded-full bg-surface border border-outline text-navy font-label text-label-sm hover:border-primary hover:bg-primary-tint transition-colors duration-state-change inline-flex items-center gap-xs shadow-sm whitespace-nowrap">
+                <button type="button" onclick="setWorkspaceQuestion(this)" class="shrink-0 min-h-[40px] lg:min-h-0 px-md py-xs rounded-full bg-surface/65 backdrop-blur-md border border-surface/90 text-navy font-label text-label-sm hover:bg-surface/95 hover:border-primary/40 transition-colors duration-state-change inline-flex items-center gap-xs shadow-sm whitespace-nowrap">
                   <span class="material-symbols-outlined text-[14px] lg:text-[15px] text-navy">auto_awesome</span>
                   <span data-design-text-token="label-sm">모집 중인 사업공고 알려줘</span>
                 </button>
-                <button type="button" onclick="setWorkspaceQuestion(this)" class="shrink-0 min-h-[40px] lg:min-h-0 px-md py-xs rounded-full bg-surface border border-outline text-navy font-label text-label-sm hover:border-primary hover:bg-primary-tint transition-colors duration-state-change inline-flex items-center gap-xs shadow-sm whitespace-nowrap">
+                <button type="button" onclick="setWorkspaceQuestion(this)" class="shrink-0 min-h-[40px] lg:min-h-0 px-md py-xs rounded-full bg-surface/65 backdrop-blur-md border border-surface/90 text-navy font-label text-label-sm hover:bg-surface/95 hover:border-primary/40 transition-colors duration-state-change inline-flex items-center gap-xs shadow-sm whitespace-nowrap">
                   <span class="material-symbols-outlined text-[14px] lg:text-[15px] text-navy">auto_awesome</span>
                   <span data-design-text-token="label-sm">우리 회사 협업 제안은요?</span>
                 </button>
               </div>
 
-              <!-- Large White Rounded Input Bar -->
-              <form class="w-full min-h-[52px] bg-surface rounded-full p-1 pl-md lg:p-2 lg:pl-lg shadow-md border border-outline flex items-center gap-sm lg:gap-md" onsubmit="event.preventDefault();">
+              <!-- Frosted Glass Rounded Input Bar -->
+              <form class="w-full min-h-[52px] apple-glass-input rounded-full p-1 pl-md lg:p-2 lg:pl-lg flex items-center gap-sm lg:gap-md" onsubmit="event.preventDefault();">
                 <span class="hidden lg:inline-block material-symbols-outlined text-navy text-[20px] shrink-0">chat_bubble_outline</span>
                 <label for="workspace-ai-input" class="sr-only">서울AI재단 AI 도우미 질문 입력</label>
                 <input id="workspace-ai-input" type="text" placeholder="무엇을 도와드릴까요? AI 교육, 사업공고, 협업 제안을 검색하세요" class="flex-1 min-w-0 min-h-[44px] lg:min-h-0 bg-transparent border-0 text-body-sm lg:text-body-md text-gray-900 placeholder:text-gray-500 focus:outline-none focus:ring-0 lg:py-sm">
-                <button type="submit" class="w-11 h-11 rounded-full bg-primary text-on-primary flex items-center justify-center hover:opacity-95 transition-opacity duration-state-change shrink-0" aria-label="질문 전송">
+                <button type="submit" class="w-11 h-11 rounded-full bg-primary text-on-primary flex items-center justify-center hover:opacity-95 transition-opacity duration-state-change shrink-0 shadow-sm" aria-label="질문 전송">
                   <span class="material-symbols-outlined text-[20px]">arrow_upward</span>
                 </button>
               </form>
