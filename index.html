@@ -1,0 +1,1130 @@
+<!DOCTYPE html><html lang="ko"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>서울AI재단 (AI 워크스페이스 시그니처)</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="276a9113958c9a1f===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#14AEF2',
+        'on-primary': '#0B2A4A',
+        'primary-tint': '#E5F2FF',
+        'primary-deep': '#007FB3',
+        'on-primary-deep': '#060606',
+        'navy': '#0B2A4A',
+        'on-navy': '#FFFFFF',
+        'success': '#15803D',
+        'on-success': '#FFFFFF',
+        'success-container': '#DCFCE7',
+        'on-success-container': '#14532D',
+        'warning': '#B45309',
+        'on-warning': '#FFFFFF',
+        'warning-container': '#FEF3C7',
+        'on-warning-container': '#78350F',
+        'danger': '#DC2626',
+        'on-danger': '#FFFFFF',
+        'danger-container': '#FEE2E2',
+        'on-danger-container': '#7F1D1D',
+        'gray-900': '#111827',
+        'gray-700': '#374151',
+        'gray-500': '#6B7280',
+        'gray-200': '#E5E7EB',
+        'gray-50': '#F9FAFB',
+        'surface': '#FFFFFF',
+        'on-surface': '#111827',
+        'surface-variant': '#F9FAFB',
+        'on-surface-variant': '#374151',
+        'outline': '#E5E7EB',
+        'outline-strong': '#CBD5E1',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '6px',
+        'md': '8px',
+        'lg': '12px',
+        'xl': '16px',
+        'full': '9999px',
+      },
+      spacing: {
+        'xs': '4px',
+        'sm': '8px',
+        'md': '16px',
+        'lg': '24px',
+        'xl': '32px',
+        '2xl': '48px',
+        'section': '40px',
+      },
+      fontFamily: {
+        'sans': ['"Pretendard GOV"', 'Pretendard', '-apple-system', 'BlinkMacSystemFont', 'system-ui', 'Roboto', '"Helvetica Neue"', '"Segoe UI"', '"Apple SD Gothic Neo"', '"Malgun Gothic"', 'sans-serif'],
+        'headline': ['"Pretendard GOV"', 'Pretendard', 'sans-serif'],
+        'body': ['"Pretendard GOV"', 'Pretendard', 'sans-serif'],
+        'caption': ['"Pretendard GOV"', 'Pretendard', 'sans-serif'],
+        'label': ['"Pretendard GOV"', 'Pretendard', 'sans-serif'],
+        'mono': ['"JetBrains Mono"', 'monospace'],
+      },
+      fontSize: {
+        'headline-lg': ['32px', { lineHeight: '44px', letterSpacing: '-0.02em', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '34px', letterSpacing: '-0.015em', fontWeight: '700' }],
+        'headline-sm': ['18px', { lineHeight: '28px', letterSpacing: '-0.01em', fontWeight: '600' }],
+        'body-md': ['16px', { lineHeight: '26px', letterSpacing: '0em', fontWeight: '400' }],
+        'body-sm': ['14px', { lineHeight: '22px', letterSpacing: '0em', fontWeight: '400' }],
+        'caption': ['13px', { lineHeight: '20px', letterSpacing: '0em', fontWeight: '400' }],
+        'label-lg': ['15px', { lineHeight: '20px', letterSpacing: '0em', fontWeight: '600' }],
+        'label-md': ['14px', { lineHeight: '20px', letterSpacing: '0em', fontWeight: '500' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0em', fontWeight: '500' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0em', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '200ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+  <link rel="stylesheet" as="style" crossorigin href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard-gov-dynamic-subset.min.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+    body {
+      font-family: "Pretendard GOV", Pretendard, -apple-system, BlinkMacSystemFont, system-ui, Roboto, "Helvetica Neue", "Segoe UI", "Apple SD Gothic Neo", "Malgun Gothic", sans-serif;
+      background-color: #F9FAFB;
+      color: #111827;
+    }
+    .workspace-hero-bg {
+      background: linear-gradient(135deg, #071D34 0%, #0B2A4A 60%, #103A66 100%);
+      position: relative;
+    }
+    .workspace-hero-glow {
+      background: radial-gradient(ellipse 60% 70% at 82% 35%, rgba(20, 174, 242, 0.22) 0%, rgba(11, 42, 74, 0) 72%);
+    }
+    .no-scrollbar::-webkit-scrollbar { display: none; }
+    .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+  </style>
+</head>
+<body class="bg-gray-50 text-on-surface antialiased min-h-screen">
+  <div class="w-full max-w-[1440px] mx-auto bg-surface min-h-screen flex flex-col shadow-sm overflow-x-clip">
+
+    <!-- TOP: Slim Seoul City Common Bar (Responsive: Mobile & Desktop) -->
+    <div class="w-full bg-surface border-b border-outline px-md py-1.5 lg:px-xl lg:py-xs flex items-center justify-between">
+      <div class="flex items-center gap-md">
+        <a href="#" class="inline-flex items-center gap-xs font-label text-label-sm text-navy" aria-label="서울특별시 홈페이지">
+          <svg class="w-4 h-4 lg:w-5 lg:h-[18px] shrink-0" viewBox="0 0 28 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <circle cx="13.5" cy="4.2" r="2.3" fill="#14AEF2"></circle>
+            <path d="M5.2 7.5C8.5 9.8 11.8 10.6 14.5 10.6C17.4 10.6 20.6 9.5 23.6 6.8C21.6 10.3 18.2 12.6 14.5 12.6C10.9 12.6 7.6 10.9 5.2 7.5Z" fill="#0B2A4A"></path>
+            <path d="M13.8 12.2C15.8 14.4 16.5 17.8 15.1 21.8C13.6 19.6 13.1 16.5 12.4 13.8C11.4 16.4 9.7 19.2 7.4 21.2C9.2 18.1 10.6 14.9 11.8 12.2H13.8Z" fill="#14AEF2"></path>
+            <path d="M16.2 13.4C18.5 15.2 20.9 17.6 22.3 20.5C19.6 18.8 17.4 16.6 15.4 14.4L16.2 13.4Z" fill="#0B2A4A"></path>
+          </svg>
+          <span data-design-text-token="label-sm">서울특별시</span>
+        </a>
+        <span class="hidden lg:inline text-outline-strong">|</span>
+        <a href="#" class="hidden lg:inline font-caption text-caption text-gray-700 hover:text-navy" data-design-text-token="caption">서울소식</a>
+        <a href="#" class="hidden lg:inline font-caption text-caption text-gray-700 hover:text-navy" data-design-text-token="caption">응답소</a>
+        <a href="#" class="hidden lg:inline font-caption text-caption text-gray-700 hover:text-navy" data-design-text-token="caption">분야별정보</a>
+      </div>
+
+      <!-- Mobile Utility Links -->
+      <div class="flex lg:hidden items-center gap-sm font-caption text-caption text-gray-700">
+        <a href="#" class="hover:text-navy" data-design-text-token="caption">서울소식</a>
+        <span class="text-outline-strong">|</span>
+        <a href="#" class="font-mono text-mono-sm text-navy" data-design-text-token="mono-sm">ENG</a>
+      </div>
+
+      <!-- Desktop Utility Links -->
+      <nav class="hidden lg:flex items-center gap-md font-caption text-caption text-gray-700" aria-label="유틸리티 메뉴">
+        <a href="#" class="hover:text-navy" data-design-text-token="caption">로그인</a>
+        <span class="text-outline-strong">|</span>
+        <a href="#" class="hover:text-navy" data-design-text-token="caption">회원가입</a>
+        <span class="text-outline-strong">|</span>
+        <a href="#" class="font-mono text-mono-sm text-navy hover:underline" data-design-text-token="mono-sm">ENG</a>
+        <span class="text-outline-strong">|</span>
+        <a href="#" class="hover:text-navy" data-design-text-token="caption">사이트맵</a>
+      </nav>
+    </div>
+
+    <!-- MOBILE TOP APP BAR (Visible below lg) -->
+    <header class="lg:hidden w-full bg-surface border-b border-outline px-2 h-16 flex items-center justify-between sticky top-0 z-30">
+      <div class="flex items-center shrink-0">
+        <button type="button" onclick="toggleMobileDrawer()" class="w-11 h-11 flex items-center justify-center text-navy hover:bg-gray-50 rounded-md shrink-0" aria-label="전체 메뉴 열기">
+          <span class="material-symbols-outlined text-[22px]">menu</span>
+        </button>
+        <a href="#" class="flex items-center gap-xs shrink-0 min-h-[44px]" aria-label="서울AI재단 홈">
+          <svg class="h-6 w-auto shrink-0" viewBox="0 0 80 36" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <path d="M2 10.5C2 5.2 5.8 2 11.4 2C16.8 2 20.2 5.1 20.2 10.1H14.1C14.1 8.1 13 7 11.3 7C9.6 7 8.5 8 8.5 9.6C8.5 11.3 9.8 12.2 12.9 13.4C17.9 15.3 20.6 17.8 20.6 23.1C20.6 29.2 16.5 32.8 10.9 32.8C5.1 32.8 1.5 29.1 1.5 23.3H7.7C7.7 26.2 9 27.6 11.1 27.6C13.1 27.6 14.2 26.4 14.2 24.4C14.2 22.3 13 21.2 9.7 19.9C4.7 18 2 15.6 2 10.5Z" fill="#0B2A4A"></path>
+            <path d="M29.8 2.4H37.8L45.2 32.4H38.5L37.1 25.8H30.3L28.9 32.4H22.4L29.8 2.4ZM31.3 20.6H36.1L33.7 9.4L31.3 20.6Z" fill="#14AEF2"></path>
+            <rect x="48.2" y="2.4" width="6.8" height="30" fill="#14AEF2"></rect>
+            <path d="M58.8 2.4H75.2V8H65.6V14.5H73.8V20H65.6V32.4H58.8V2.4Z" fill="#0B2A4A"></path>
+          </svg>
+          <div class="flex flex-col leading-none">
+            <span class="font-label text-label-sm text-navy leading-tight whitespace-nowrap" data-design-text-token="label-sm">서울AI재단</span>
+          </div>
+        </a>
+      </div>
+
+      <!-- SNS Icons + Search Right -->
+      <div class="flex items-center shrink-0">
+        <a href="#" class="w-9 sm:w-11 h-11 flex items-center justify-center text-navy hover:bg-gray-50 rounded-md" aria-label="블로그">
+          <span class="material-symbols-outlined text-[18px]">article</span>
+        </a>
+        <a href="#" class="w-9 sm:w-11 h-11 flex items-center justify-center text-navy hover:bg-gray-50 rounded-md" aria-label="페이스북">
+          <span class="material-symbols-outlined text-[18px]">public</span>
+        </a>
+        <a href="#" class="w-9 sm:w-11 h-11 flex items-center justify-center text-navy hover:bg-gray-50 rounded-md" aria-label="유튜브">
+          <span class="material-symbols-outlined text-[18px]">smart_display</span>
+        </a>
+        <a href="#" class="w-9 sm:w-11 h-11 flex items-center justify-center text-navy hover:bg-gray-50 rounded-md" aria-label="인스타그램">
+          <span class="material-symbols-outlined text-[18px]">photo_camera</span>
+        </a>
+        <button type="button" onclick="focusFloatingSearch()" class="w-9 sm:w-11 h-11 flex items-center justify-center text-navy hover:bg-gray-50 rounded-md" aria-label="검색">
+          <span class="material-symbols-outlined text-[20px]">search</span>
+        </button>
+      </div>
+    </header>
+
+    <!-- MOBILE SLIDE-IN BLACK DRAWER (Smooth transition, visible below lg) -->
+    <div id="mobile-drawer-backdrop" onclick="toggleMobileDrawer(false)" aria-hidden="true" class="lg:hidden fixed inset-0 z-50 bg-black/50 backdrop-blur-[2px] opacity-0 pointer-events-none transition-opacity duration-300 ease-out"></div>
+    <aside id="mobile-drawer" aria-hidden="true" inert class="lg:hidden fixed inset-y-0 left-0 z-50 w-full max-w-[360px] bg-[#000000] text-on-navy p-lg overflow-y-auto flex flex-col justify-between gap-lg -translate-x-full transition-transform duration-300 ease-[cubic-bezier(0.2,0,0,1)]">
+      <div class="flex flex-col gap-lg">
+        <div class="flex items-center justify-between border-b border-surface/15 pb-md">
+          <div class="flex items-center gap-sm">
+            <svg class="h-7 w-auto shrink-0" viewBox="0 0 88 38" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <path d="M2 10.5C2 5.2 5.8 2 11.4 2C16.8 2 20.2 5.1 20.2 10.1H14.1C14.1 8.1 13 7 11.3 7C9.6 7 8.5 8 8.5 9.6C8.5 11.3 9.8 12.2 12.9 13.4C17.9 15.3 20.6 17.8 20.6 23.1C20.6 29.2 16.5 32.8 10.9 32.8C5.1 32.8 1.5 29.1 1.5 23.3H7.7C7.7 26.2 9 27.6 11.1 27.6C13.1 27.6 14.2 26.4 14.2 24.4C14.2 22.3 13 21.2 9.7 19.9C4.7 18 2 15.6 2 10.5Z" fill="#FFFFFF"></path>
+              <path d="M29.8 2.4H37.8L45.2 32.4H38.5L37.1 25.8H30.3L28.9 32.4H22.4L29.8 2.4ZM31.3 20.6H36.1L33.7 9.4L31.3 20.6Z" fill="#14AEF2"></path>
+              <rect x="48.2" y="2.4" width="6.8" height="30" fill="#14AEF2"></rect>
+              <path d="M58.8 2.4H75.2V8H65.6V14.5H73.8V20H65.6V32.4H58.8V2.4Z" fill="#FFFFFF"></path>
+            </svg>
+            <span class="font-headline text-headline-sm text-on-navy">서울AI재단</span>
+          </div>
+          <button type="button" onclick="toggleMobileDrawer(false)" class="w-11 h-11 flex items-center justify-center text-on-navy hover:bg-surface/10 rounded-md" aria-label="메뉴 닫기">
+            <span class="material-symbols-outlined text-[22px]">close</span>
+          </button>
+        </div>
+
+        <nav class="flex flex-col gap-xs" aria-label="모바일 주 메뉴">
+          <a href="#" class="min-h-[44px] flex items-center gap-sm px-sm rounded-lg bg-surface/15 text-on-navy font-label text-label-md">
+            <span class="material-symbols-outlined text-primary text-[20px]">work</span>
+            <span>주요사업</span>
+          </a>
+          <a href="#" class="min-h-[44px] flex items-center gap-sm px-sm rounded-lg text-gray-200 hover:bg-surface/10 font-label text-label-md">
+            <span class="material-symbols-outlined text-gray-200 text-[20px]">forum</span>
+            <span>소통마당</span>
+          </a>
+          <a href="#" class="min-h-[44px] flex items-center gap-sm px-sm rounded-lg text-gray-200 hover:bg-surface/10 font-label text-label-md">
+            <span class="material-symbols-outlined text-gray-200 text-[20px]">library_books</span>
+            <span>지식정보</span>
+          </a>
+          <a href="#" class="min-h-[44px] flex items-center gap-sm px-sm rounded-lg text-gray-200 hover:bg-surface/10 font-label text-label-md">
+            <span class="material-symbols-outlined text-gray-200 text-[20px]">notifications</span>
+            <span>알림마당</span>
+          </a>
+          <a href="#" class="min-h-[44px] flex items-center gap-sm px-sm rounded-lg text-gray-200 hover:bg-surface/10 font-label text-label-md">
+            <span class="material-symbols-outlined text-gray-200 text-[20px]">apartment</span>
+            <span>기관소개</span>
+          </a>
+          <a href="#" class="min-h-[44px] flex items-center gap-sm px-sm rounded-lg text-gray-200 hover:bg-surface/10 font-label text-label-md">
+            <span class="material-symbols-outlined text-gray-200 text-[20px]">policy</span>
+            <span>정보공개</span>
+          </a>
+        </nav>
+
+        <div class="border-t border-surface/15 pt-md flex flex-col gap-xs">
+          <span class="font-label text-label-sm text-gray-200 pb-xs">주요서비스</span>
+          <div class="grid grid-cols-2 gap-xs">
+            <a href="#" class="min-h-[44px] flex items-center text-gray-200 hover:text-on-navy text-body-sm">기관소개</a>
+            <a href="#" class="min-h-[44px] flex items-center text-gray-200 hover:text-on-navy text-body-sm">채용공고</a>
+            <a href="#" class="min-h-[44px] flex items-center text-gray-200 hover:text-on-navy text-body-sm">입찰공고</a>
+            <a href="#" class="min-h-[44px] flex items-center text-gray-200 hover:text-on-navy text-body-sm">연구보고서</a>
+            <a href="#" class="min-h-[44px] flex items-center text-gray-200 hover:text-on-navy text-body-sm">언론보도</a>
+            <a href="#" class="min-h-[44px] flex items-center text-gray-200 hover:text-on-navy text-body-sm">서울AI스마트시티센터</a>
+            <a href="#" class="min-h-[44px] flex items-center text-gray-200 hover:text-on-navy text-body-sm">서울AI에듀테크</a>
+            <a href="#" class="min-h-[44px] flex items-center text-gray-200 hover:text-on-navy text-body-sm">스마트라이프위크</a>
+            <a href="#" class="min-h-[44px] flex items-center text-gray-200 hover:text-on-navy text-body-sm">서울AI플랫폼</a>
+            <a href="#" class="min-h-[44px] flex items-center text-gray-200 hover:text-on-navy text-body-sm">오시는길</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="flex items-center justify-between pt-md border-t border-surface/15">
+        <a href="#" class="min-h-[44px] font-label text-label-sm text-gray-200 hover:text-on-navy inline-flex items-center gap-xs">
+          <span class="material-symbols-outlined text-[16px]">login</span> 로그인
+        </a>
+        <a href="#" class="px-sm py-xs rounded bg-surface/10 font-mono text-mono-sm text-on-navy hover:bg-surface/20">ENG</a>
+      </div>
+    </aside>
+
+    <div class="flex w-full flex-1">
+
+      <!-- DESKTOP LEFT SIDEBAR (280px, Black #000000, Visible lg+) -->
+      <aside id="desktop-sidebar" class="hidden lg:block w-[280px] shrink-0 bg-[#000000] text-on-navy border-r border-surface/10 overflow-hidden transition-[width,opacity] duration-300 ease-[cubic-bezier(0.2,0,0,1)]">
+        <div class="w-[280px] min-h-full flex flex-col justify-between">
+          <div class="flex flex-col">
+            <!-- Logo at Top: Official SAIF 서울AI재단 CI + Sidebar Toggle Button -->
+            <div class="px-lg py-lg border-b border-surface/10 flex items-center justify-between gap-sm">
+              <a href="#" class="flex items-center gap-sm min-w-0" aria-label="서울AI재단 홈">
+                <svg class="h-8 w-auto shrink-0" viewBox="0 0 88 38" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                  <!-- S (White) -->
+                  <path d="M2 10.5C2 5.2 5.8 2 11.4 2C16.8 2 20.2 5.1 20.2 10.1H14.1C14.1 8.1 13 7 11.3 7C9.6 7 8.5 8 8.5 9.6C8.5 11.3 9.8 12.2 12.9 13.4C17.9 15.3 20.6 17.8 20.6 23.1C20.6 29.2 16.5 32.8 10.9 32.8C5.1 32.8 1.5 29.1 1.5 23.3H7.7C7.7 26.2 9 27.6 11.1 27.6C13.1 27.6 14.2 26.4 14.2 24.4C14.2 22.3 13 21.2 9.7 19.9C4.7 18 2 15.6 2 10.5Z" fill="#FFFFFF"></path>
+                  <!-- A (Sky Blue #14AEF2) -->
+                  <path d="M29.8 2.4H37.8L45.2 32.4H38.5L37.1 25.8H30.3L28.9 32.4H22.4L29.8 2.4ZM31.3 20.6H36.1L33.7 9.4L31.3 20.6Z" fill="#14AEF2"></path>
+                  <!-- I (Sky Blue #14AEF2) -->
+                  <rect x="48.2" y="2.4" width="6.8" height="30" fill="#14AEF2"></rect>
+                  <!-- F (White) -->
+                  <path d="M58.8 2.4H75.2V8H65.6V14.5H73.8V20H65.6V32.4H58.8V2.4Z" fill="#FFFFFF"></path>
+                </svg>
+                <div class="flex flex-col leading-none">
+                  <span class="font-headline text-headline-sm text-on-navy tracking-tight leading-none" data-design-text-token="headline-sm">서울AI재단</span>
+                  <span class="font-caption text-[11px] font-medium text-gray-200 tracking-tight leading-tight mt-0.5">Seoul AI Foundation</span>
+                </div>
+              </a>
+              <button type="button" id="sidebar-close-btn" onclick="toggleDesktopSidebar()" class="w-9 h-9 rounded-lg bg-surface/10 hover:bg-surface/20 border border-surface/20 text-on-navy flex items-center justify-center shrink-0 transition-colors duration-state-change" aria-label="사이드바 닫기" title="사이드바 닫기">
+                <span class="material-symbols-outlined text-[20px]">left_panel_close</span>
+              </button>
+            </div>
+
+            <!-- Main Menu List with Icons (6 items including 정보공개) -->
+            <nav class="px-md py-md flex flex-col gap-xs" aria-label="주 메뉴">
+              <a href="#" class="flex items-center gap-sm px-md py-sm rounded-lg bg-surface/15 text-on-navy font-label text-label-md">
+                <span class="material-symbols-outlined text-primary text-[20px]">work</span>
+                <span data-design-text-token="label-md">주요사업</span>
+              </a>
+              <a href="#" class="flex items-center gap-sm px-md py-sm rounded-lg text-gray-200 hover:bg-surface/10 hover:text-on-navy font-label text-label-md transition-colors duration-state-change">
+                <span class="material-symbols-outlined text-gray-200 text-[20px]">forum</span>
+                <span data-design-text-token="label-md">소통마당</span>
+              </a>
+              <a href="#" class="flex items-center gap-sm px-md py-sm rounded-lg text-gray-200 hover:bg-surface/10 hover:text-on-navy font-label text-label-md transition-colors duration-state-change">
+                <span class="material-symbols-outlined text-gray-200 text-[20px]">library_books</span>
+                <span data-design-text-token="label-md">지식정보</span>
+              </a>
+              <a href="#" class="flex items-center gap-sm px-md py-sm rounded-lg text-gray-200 hover:bg-surface/10 hover:text-on-navy font-label text-label-md transition-colors duration-state-change">
+                <span class="material-symbols-outlined text-gray-200 text-[20px]">notifications</span>
+                <span data-design-text-token="label-md">알림마당</span>
+              </a>
+              <a href="#" class="flex items-center gap-sm px-md py-sm rounded-lg text-gray-200 hover:bg-surface/10 hover:text-on-navy font-label text-label-md transition-colors duration-state-change">
+                <span class="material-symbols-outlined text-gray-200 text-[20px]">apartment</span>
+                <span data-design-text-token="label-md">기관소개</span>
+              </a>
+              <a href="#" class="flex items-center gap-sm px-md py-sm rounded-lg text-gray-200 hover:bg-surface/10 hover:text-on-navy font-label text-label-md transition-colors duration-state-change">
+                <span class="material-symbols-outlined text-gray-200 text-[20px]">policy</span>
+                <span data-design-text-token="label-md">정보공개</span>
+              </a>
+            </nav>
+
+            <!-- Divider -->
+            <div class="mx-lg my-xs border-t border-surface/15"></div>
+
+            <!-- 주요서비스: 10 Service Buttons in a Vertical List -->
+            <div class="px-md py-md flex flex-col gap-xs">
+              <div class="px-md pb-xs">
+                <span class="font-label text-label-sm text-gray-200 tracking-wide" data-design-text-token="label-sm">주요서비스</span>
+              </div>
+              <a href="#" class="flex items-center gap-sm px-md py-xs rounded-md text-gray-200 hover:bg-surface/10 hover:text-on-navy font-body text-body-sm transition-colors duration-state-change">
+                <span class="material-symbols-outlined text-primary text-[18px]">apartment</span>
+                <span data-design-text-token="body-sm">기관소개</span>
+              </a>
+              <a href="#" class="flex items-center gap-sm px-md py-xs rounded-md text-gray-200 hover:bg-surface/10 hover:text-on-navy font-body text-body-sm transition-colors duration-state-change">
+                <span class="material-symbols-outlined text-primary text-[18px]">badge</span>
+                <span data-design-text-token="body-sm">채용공고</span>
+              </a>
+              <a href="#" class="flex items-center gap-sm px-md py-xs rounded-md text-gray-200 hover:bg-surface/10 hover:text-on-navy font-body text-body-sm transition-colors duration-state-change">
+                <span class="material-symbols-outlined text-primary text-[18px]">gavel</span>
+                <span data-design-text-token="body-sm">입찰공고</span>
+              </a>
+              <a href="#" class="flex items-center gap-sm px-md py-xs rounded-md text-gray-200 hover:bg-surface/10 hover:text-on-navy font-body text-body-sm transition-colors duration-state-change">
+                <span class="material-symbols-outlined text-primary text-[18px]">menu_book</span>
+                <span data-design-text-token="body-sm">연구보고서</span>
+              </a>
+              <a href="#" class="flex items-center gap-sm px-md py-xs rounded-md text-gray-200 hover:bg-surface/10 hover:text-on-navy font-body text-body-sm transition-colors duration-state-change">
+                <span class="material-symbols-outlined text-primary text-[18px]">newspaper</span>
+                <span data-design-text-token="body-sm">언론보도</span>
+              </a>
+              <a href="#" class="flex items-center justify-between gap-sm px-md py-xs rounded-md text-gray-200 hover:bg-surface/10 hover:text-on-navy font-body text-body-sm transition-colors duration-state-change">
+                <span class="flex items-center gap-sm">
+                  <span class="material-symbols-outlined text-primary text-[18px]">location_city</span>
+                  <span data-design-text-token="body-sm">서울AI스마트시티센터</span>
+                </span>
+                <span class="material-symbols-outlined text-gray-200 text-[14px]">open_in_new</span>
+              </a>
+              <a href="#" class="flex items-center justify-between gap-sm px-md py-xs rounded-md text-gray-200 hover:bg-surface/10 hover:text-on-navy font-body text-body-sm transition-colors duration-state-change">
+                <span class="flex items-center gap-sm">
+                  <span class="material-symbols-outlined text-primary text-[18px]">cast_for_education</span>
+                  <span data-design-text-token="body-sm">서울AI에듀테크</span>
+                </span>
+                <span class="material-symbols-outlined text-gray-200 text-[14px]">open_in_new</span>
+              </a>
+              <a href="#" class="flex items-center justify-between gap-sm px-md py-xs rounded-md text-gray-200 hover:bg-surface/10 hover:text-on-navy font-body text-body-sm transition-colors duration-state-change">
+                <span class="flex items-center gap-sm">
+                  <span class="material-symbols-outlined text-primary text-[18px]">celebration</span>
+                  <span data-design-text-token="body-sm">스마트라이프위크</span>
+                </span>
+                <span class="material-symbols-outlined text-gray-200 text-[14px]">open_in_new</span>
+              </a>
+              <a href="#" class="flex items-center justify-between gap-sm px-md py-xs rounded-md text-gray-200 hover:bg-surface/10 hover:text-on-navy font-body text-body-sm transition-colors duration-state-change">
+                <span class="flex items-center gap-sm">
+                  <span class="material-symbols-outlined text-primary text-[18px]">dns</span>
+                  <span data-design-text-token="body-sm">서울AI플랫폼</span>
+                </span>
+                <span class="material-symbols-outlined text-gray-200 text-[14px]">open_in_new</span>
+              </a>
+              <a href="#" class="flex items-center gap-sm px-md py-xs rounded-md text-gray-200 hover:bg-surface/10 hover:text-on-navy font-body text-body-sm transition-colors duration-state-change">
+                <span class="material-symbols-outlined text-primary text-[18px]">pin_drop</span>
+                <span data-design-text-token="body-sm">오시는길</span>
+              </a>
+            </div>
+          </div>
+
+          <!-- Bottom of Sidebar: SNS Icons + 로그인 / ENG -->
+          <div class="px-lg py-lg border-t border-surface/15 flex flex-col gap-md">
+            <div class="grid grid-cols-4 gap-xs">
+              <a href="#" title="블로그" class="flex flex-col items-center gap-xs py-xs rounded-md bg-surface/5 hover:bg-surface/15 text-gray-200 hover:text-on-navy transition-colors duration-state-change">
+                <span class="material-symbols-outlined text-[18px]">article</span>
+                <span class="font-caption text-caption" data-design-text-token="caption">블로그</span>
+              </a>
+              <a href="#" title="페이스북" class="flex flex-col items-center gap-xs py-xs rounded-md bg-surface/5 hover:bg-surface/15 text-gray-200 hover:text-on-navy transition-colors duration-state-change">
+                <span class="material-symbols-outlined text-[18px]">public</span>
+                <span class="font-caption text-caption" data-design-text-token="caption">페이스북</span>
+              </a>
+              <a href="#" title="유튜브" class="flex flex-col items-center gap-xs py-xs rounded-md bg-surface/5 hover:bg-surface/15 text-gray-200 hover:text-on-navy transition-colors duration-state-change">
+                <span class="material-symbols-outlined text-[18px]">smart_display</span>
+                <span class="font-caption text-caption" data-design-text-token="caption">유튜브</span>
+              </a>
+              <a href="#" title="인스타그램" class="flex flex-col items-center gap-xs py-xs rounded-md bg-surface/5 hover:bg-surface/15 text-gray-200 hover:text-on-navy transition-colors duration-state-change">
+                <span class="material-symbols-outlined text-[18px]">photo_camera</span>
+                <span class="font-caption text-caption" data-design-text-token="caption">인스타</span>
+              </a>
+            </div>
+
+            <div class="flex items-center justify-between pt-xs border-t border-surface/10">
+              <a href="#" class="font-label text-label-sm text-gray-200 hover:text-on-navy inline-flex items-center gap-xs" data-design-text-token="label-sm">
+                <span class="material-symbols-outlined text-[16px]">login</span> 로그인
+              </a>
+              <a href="#" class="px-sm py-xs rounded bg-surface/10 font-mono text-mono-sm text-on-navy hover:bg-surface/20" data-design-text-token="mono-sm">ENG</a>
+            </div>
+          </div>
+        </div>
+      </aside>
+
+      <!-- CENTER AREA (Scrollable Content) -->
+      <main class="flex-1 min-w-0 relative flex flex-col bg-gray-50">
+        <!-- Desktop Sidebar Open Button (Visible lg+ when collapsed) -->
+        <button type="button" id="sidebar-open-btn" onclick="toggleDesktopSidebar()" aria-hidden="true" tabindex="-1" class="hidden lg:flex absolute top-lg left-lg z-30 w-10 h-10 rounded-lg bg-surface border border-outline shadow-md text-navy hover:border-primary items-center justify-center opacity-0 scale-90 pointer-events-none transition-[opacity,transform,border-color] duration-200 ease-out" aria-label="사이드바 열기" title="사이드바 열기">
+          <span class="material-symbols-outlined text-[20px]">left_panel_open</span>
+        </button>
+
+      <!-- Main Workspace Scroll Content -->
+      <div class="px-md py-md lg:p-xl flex flex-col gap-lg lg:gap-xl flex-1">
+
+        <!-- Hero Rolling Banner Carousel (4 Slides, Smooth Horizontal Track + Touch Swipe) -->
+        <section id="hero-carousel" class="w-full workspace-hero-bg text-on-navy rounded-2xl relative overflow-hidden shadow-md min-h-[300px] lg:min-h-[340px]" aria-roledescription="carousel" aria-label="서울AI재단 주요 소식 배너">
+          <div id="hero-track" class="flex w-full transition-transform duration-700 ease-[cubic-bezier(0.22,1,0.36,1)] will-change-transform">
+            <!-- Slide 1: 세계는 이제 AI 시대 -->
+            <div class="hero-slide w-full shrink-0 relative z-10 p-lg pb-16 lg:p-2xl lg:pb-20 xl:pb-2xl flex flex-col justify-center gap-md min-h-[300px] lg:min-h-[340px]" data-slide-index="0">
+              <img src="./images/live_hero_1.jpg" alt="서울 AI 3대 강국의 미래를 여는 네온 빛 궤적 배경" class="absolute inset-0 w-full h-full object-cover pointer-events-none">
+              <div class="absolute inset-0 bg-gradient-to-b from-gray-900/75 via-gray-900/55 to-gray-900/30 lg:bg-gradient-to-r lg:from-gray-900/70 lg:via-gray-900/30 lg:to-transparent pointer-events-none"></div>
+              <div class="hero-slide-content relative z-10 max-w-2xl flex flex-col gap-md transition-all duration-700 ease-out opacity-100 translate-y-0">
+                <div class="inline-flex items-center gap-xs lg:gap-sm self-start px-sm lg:px-md py-xs rounded-full bg-surface/15 backdrop-blur-sm border border-surface/25">
+                  <span class="w-2 h-2 rounded-full bg-primary inline-block"></span>
+                  <span class="font-label text-label-sm lg:text-label-md text-on-navy tracking-wide" data-design-text-token="label-md">세계는 이제 AI 시대</span>
+                </div>
+                <h1 class="font-headline text-headline-md lg:text-headline-lg text-on-navy text-balance drop-shadow-sm" data-design-text-token="headline-lg">
+                  <span class="font-bold">서울 AI 3대 강국</span>의 미래를 열다.<br>
+                  <span class="font-bold">서울AI재단</span>과 함께합니다.
+                </h1>
+                <p class="font-body text-body-sm lg:text-body-md text-gray-200 text-pretty" data-design-text-token="body-md">
+                  서울시의 AI 행정, 시민 교육, 스마트시티, 기업 생태계를 운영하는 공공기관
+                </p>
+                <div class="grid grid-cols-2 gap-sm lg:flex lg:items-center lg:gap-md pt-xs">
+                  <button type="button" class="min-h-[44px] px-sm lg:px-lg py-sm rounded-lg bg-primary text-on-primary font-label text-label-md lg:text-label-lg inline-flex items-center justify-center gap-xs lg:gap-sm hover:opacity-95 transition-opacity duration-state-change shadow-sm whitespace-nowrap">
+                    <span data-design-text-token="label-lg">교육·배움터 신청</span>
+                    <span class="hidden lg:inline-block material-symbols-outlined text-[18px]">arrow_forward</span>
+                  </button>
+                  <button type="button" class="min-h-[44px] px-sm lg:px-lg py-sm rounded-lg bg-surface/10 backdrop-blur-sm border border-on-navy/70 text-on-navy font-label text-label-md lg:text-label-lg inline-flex items-center justify-center hover:bg-surface/20 transition-colors duration-state-change whitespace-nowrap">
+                    <span data-design-text-token="label-lg">사업공고 보기</span>
+                  </button>
+                </div>
+              </div>
+            </div>
+
+            <!-- Slide 2: Connecting AI Seoul, Powering Future -->
+            <div class="hero-slide w-full shrink-0 relative z-10 p-lg pb-16 lg:p-2xl lg:pb-20 xl:pb-2xl flex flex-col justify-center gap-md min-h-[300px] lg:min-h-[340px]" data-slide-index="1" aria-hidden="true">
+              <img src="./images/live_hero_2.jpg" alt="서울 스카이라인과 미래를 향한 블루 빛 궤적 배경" class="absolute inset-0 w-full h-full object-cover pointer-events-none">
+              <div class="absolute inset-0 bg-gradient-to-b from-gray-900/75 via-gray-900/55 to-gray-900/30 lg:bg-gradient-to-r lg:from-gray-900/70 lg:via-gray-900/30 lg:to-transparent pointer-events-none"></div>
+              <div class="hero-slide-content relative z-10 max-w-2xl flex flex-col gap-md transition-all duration-700 ease-out opacity-0 translate-y-3">
+                <div class="inline-flex items-center gap-xs lg:gap-sm self-start px-sm lg:px-md py-xs rounded-full bg-surface/15 backdrop-blur-sm border border-surface/25">
+                  <span class="w-2 h-2 rounded-full bg-primary inline-block"></span>
+                  <span class="font-mono text-mono-sm text-on-navy tracking-wider" data-design-text-token="mono-sm">Connecting AI Seoul, Powering Future</span>
+                </div>
+                <h2 class="font-headline text-headline-md lg:text-headline-lg text-on-navy text-balance drop-shadow-sm" data-design-text-token="headline-lg">
+                  서울 AI 경쟁력의 중심에는<br>
+                  <span class="font-bold">서울AI재단</span>이 있습니다.
+                </h2>
+                <p class="font-body text-body-sm lg:text-body-md text-gray-200 text-pretty" data-design-text-token="body-md">
+                  글로벌 AI 선도 도시 서울을 향한 정책 연구와 핵심 인재·기업 생태계 육성
+                </p>
+                <div class="grid grid-cols-2 gap-sm lg:flex lg:items-center lg:gap-md pt-xs">
+                  <button type="button" class="min-h-[44px] px-sm lg:px-lg py-sm rounded-lg bg-primary text-on-primary font-label text-label-md lg:text-label-lg inline-flex items-center justify-center gap-xs lg:gap-sm hover:opacity-95 transition-opacity duration-state-change shadow-sm whitespace-nowrap">
+                    <span data-design-text-token="label-lg">기관소개 보기</span>
+                    <span class="hidden lg:inline-block material-symbols-outlined text-[18px]">arrow_forward</span>
+                  </button>
+                  <button type="button" class="min-h-[44px] px-sm lg:px-lg py-sm rounded-lg bg-surface/10 backdrop-blur-sm border border-on-navy/70 text-on-navy font-label text-label-md lg:text-label-lg inline-flex items-center justify-center hover:bg-surface/20 transition-colors duration-state-change whitespace-nowrap">
+                    <span data-design-text-token="label-lg">연구보고서 보기</span>
+                  </button>
+                </div>
+              </div>
+            </div>
+
+            <!-- Slide 3: 디지털 포용으로 동행서울 구현 -->
+            <div class="hero-slide w-full shrink-0 relative z-10 p-lg pb-16 lg:p-2xl lg:pb-20 xl:pb-2xl flex flex-col justify-center gap-md min-h-[300px] lg:min-h-[340px]" data-slide-index="2" aria-hidden="true">
+              <img src="./images/live_hero_3.jpg" alt="로봇 손과 사람의 손이 홀로그램을 연결하는 미래 기술 배경" class="absolute inset-0 w-full h-full object-cover pointer-events-none">
+              <div class="absolute inset-0 bg-gradient-to-b from-gray-900/75 via-gray-900/55 to-gray-900/30 lg:bg-gradient-to-r lg:from-gray-900/70 lg:via-gray-900/30 lg:to-transparent pointer-events-none"></div>
+              <div class="hero-slide-content relative z-10 max-w-2xl flex flex-col gap-md transition-all duration-700 ease-out opacity-0 translate-y-3">
+                <div class="inline-flex items-center gap-xs lg:gap-sm self-start px-sm lg:px-md py-xs rounded-full bg-surface/15 backdrop-blur-sm border border-surface/25">
+                  <span class="w-2 h-2 rounded-full bg-primary inline-block"></span>
+                  <span class="font-label text-label-sm lg:text-label-md text-on-navy tracking-wide" data-design-text-token="label-md">디지털 포용으로 동행서울 구현</span>
+                </div>
+                <h2 class="font-headline text-headline-md lg:text-headline-lg text-on-navy text-balance drop-shadow-sm" data-design-text-token="headline-lg">
+                  <span class="font-bold">AI와의 동행,</span><br>
+                  <span class="font-bold">서울 시민</span>과 AI가 만나는 새로운 연결
+                </h2>
+                <p class="font-body text-body-sm lg:text-body-md text-gray-200 text-pretty" data-design-text-token="body-md">
+                  전 세대 서울 시민을 위한 맞춤형 AI 리터러시 및 가까운 디지털배움터 체험 교육
+                </p>
+                <div class="grid grid-cols-2 gap-sm lg:flex lg:items-center lg:gap-md pt-xs">
+                  <button type="button" class="min-h-[44px] px-sm lg:px-lg py-sm rounded-lg bg-primary text-on-primary font-label text-label-md lg:text-label-lg inline-flex items-center justify-center gap-xs lg:gap-sm hover:opacity-95 transition-opacity duration-state-change shadow-sm whitespace-nowrap">
+                    <span data-design-text-token="label-lg">디지털배움터 찾기</span>
+                    <span class="hidden lg:inline-block material-symbols-outlined text-[18px]">arrow_forward</span>
+                  </button>
+                  <button type="button" class="min-h-[44px] px-sm lg:px-lg py-sm rounded-lg bg-surface/10 backdrop-blur-sm border border-on-navy/70 text-on-navy font-label text-label-md lg:text-label-lg inline-flex items-center justify-center hover:bg-surface/20 transition-colors duration-state-change whitespace-nowrap">
+                    <span data-design-text-token="label-lg">교육 일정 보기</span>
+                  </button>
+                </div>
+              </div>
+            </div>
+
+            <!-- Slide 4: 스마트시티 글로벌 경쟁력 강화 -->
+            <div class="hero-slide w-full shrink-0 relative z-10 p-lg pb-16 lg:p-2xl lg:pb-20 xl:pb-2xl flex flex-col justify-center gap-md min-h-[300px] lg:min-h-[340px]" data-slide-index="3" aria-hidden="true">
+              <img src="./images/live_hero_4.jpg" alt="AI 스마트시티 글로벌 지구본 그래픽 배경" class="absolute inset-0 w-full h-full object-cover pointer-events-none">
+              <div class="absolute inset-0 bg-gradient-to-b from-gray-900/75 via-gray-900/55 to-gray-900/30 lg:bg-gradient-to-r lg:from-gray-900/70 lg:via-gray-900/30 lg:to-transparent pointer-events-none"></div>
+              <div class="hero-slide-content relative z-10 max-w-2xl flex flex-col gap-md transition-all duration-700 ease-out opacity-0 translate-y-3">
+                <div class="inline-flex items-center gap-xs lg:gap-sm self-start px-sm lg:px-md py-xs rounded-full bg-surface/15 backdrop-blur-sm border border-surface/25">
+                  <span class="w-2 h-2 rounded-full bg-primary inline-block"></span>
+                  <span class="font-label text-label-sm lg:text-label-md text-on-navy tracking-wide" data-design-text-token="label-md">스마트시티 글로벌 경쟁력 강화</span>
+                </div>
+                <h2 class="font-headline text-headline-md lg:text-headline-lg text-on-navy text-balance drop-shadow-sm" data-design-text-token="headline-lg">
+                  <span class="font-bold">서울, 스마트시티</span>로 세계를 리드하다.<br>
+                  미래 도시, <span class="font-bold">서울의 도약</span>
+                </h2>
+                <p class="font-body text-body-sm lg:text-body-md text-gray-200 text-pretty" data-design-text-token="body-md">
+                  스마트라이프위크(SLW)와 AI·스마트시티 실증으로 열어가는 글로벌 미래 도시
+                </p>
+                <div class="grid grid-cols-2 gap-sm lg:flex lg:items-center lg:gap-md pt-xs">
+                  <button type="button" class="min-h-[44px] px-sm lg:px-lg py-sm rounded-lg bg-primary text-on-primary font-label text-label-md lg:text-label-lg inline-flex items-center justify-center gap-xs lg:gap-sm hover:opacity-95 transition-opacity duration-state-change shadow-sm whitespace-nowrap">
+                    <span data-design-text-token="label-lg">SLW 사전등록</span>
+                    <span class="hidden lg:inline-block material-symbols-outlined text-[18px]">arrow_forward</span>
+                  </button>
+                  <button type="button" class="min-h-[44px] px-sm lg:px-lg py-sm rounded-lg bg-surface/10 backdrop-blur-sm border border-on-navy/70 text-on-navy font-label text-label-md lg:text-label-lg inline-flex items-center justify-center hover:bg-surface/20 transition-colors duration-state-change whitespace-nowrap">
+                    <span data-design-text-token="label-lg">실증·협업 제안</span>
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Mobile Carousel Controls (Centered Dots + Bottom-Right Pause, visible below lg) -->
+          <div class="lg:hidden absolute bottom-sm left-0 right-0 px-lg z-20 flex items-center justify-between">
+            <div class="w-11 shrink-0" aria-hidden="true"></div>
+            <div class="flex items-center justify-center" role="tablist" aria-label="배너 슬라이드 선택">
+              <button type="button" onclick="goToHeroSlide(0)" class="mobile-hero-dot w-11 h-11 flex items-center justify-center" aria-label="1번 슬라이드">
+                <span class="dot-pill h-2 w-6 rounded-full bg-primary transition-all duration-300"></span>
+              </button>
+              <button type="button" onclick="goToHeroSlide(1)" class="mobile-hero-dot w-11 h-11 flex items-center justify-center" aria-label="2번 슬라이드">
+                <span class="dot-pill h-2 w-2 rounded-full bg-surface/40 transition-all duration-300"></span>
+              </button>
+              <button type="button" onclick="goToHeroSlide(2)" class="mobile-hero-dot w-11 h-11 flex items-center justify-center" aria-label="3번 슬라이드">
+                <span class="dot-pill h-2 w-2 rounded-full bg-surface/40 transition-all duration-300"></span>
+              </button>
+              <button type="button" onclick="goToHeroSlide(3)" class="mobile-hero-dot w-11 h-11 flex items-center justify-center" aria-label="4번 슬라이드">
+                <span class="dot-pill h-2 w-2 rounded-full bg-surface/40 transition-all duration-300"></span>
+              </button>
+            </div>
+            <button type="button" id="mobile-hero-pause-btn" onclick="toggleHeroAutoplay()" class="w-11 h-11 rounded-full bg-surface/15 backdrop-blur-sm hover:bg-surface/25 border border-surface/25 text-on-navy flex items-center justify-center shrink-0" aria-label="자동 재생 일시정지">
+              <span id="mobile-hero-pause-icon" class="material-symbols-outlined text-[18px]">pause</span>
+            </button>
+          </div>
+
+          <!-- Desktop Carousel Controls at Bottom Right (Visible lg+) -->
+          <div class="hidden lg:flex absolute bottom-lg right-2xl z-20 items-center justify-end gap-md">
+            <!-- Progress Dots -->
+            <div class="flex items-center gap-xs" role="tablist" aria-label="배너 슬라이드 선택">
+              <button type="button" onclick="goToHeroSlide(0)" class="hero-dot h-2.5 w-6 rounded-full bg-primary transition-all duration-300" aria-label="1번 슬라이드"></button>
+              <button type="button" onclick="goToHeroSlide(1)" class="hero-dot h-2.5 w-2.5 rounded-full bg-surface/40 hover:bg-surface/70 transition-all duration-300" aria-label="2번 슬라이드"></button>
+              <button type="button" onclick="goToHeroSlide(2)" class="hero-dot h-2.5 w-2.5 rounded-full bg-surface/40 hover:bg-surface/70 transition-all duration-300" aria-label="3번 슬라이드"></button>
+              <button type="button" onclick="goToHeroSlide(3)" class="hero-dot h-2.5 w-2.5 rounded-full bg-surface/40 hover:bg-surface/70 transition-all duration-300" aria-label="4번 슬라이드"></button>
+            </div>
+
+            <!-- Page Indicator + Prev / Pause / Next Controls -->
+            <div class="flex items-center gap-xs bg-surface/10 backdrop-blur-sm border border-surface/25 rounded-full px-sm py-xs">
+              <span id="hero-page-indicator" class="px-sm font-mono text-mono-sm text-on-navy tabular-nums" data-design-text-token="mono-sm">1/4</span>
+              <button type="button" onclick="prevHeroSlide()" class="w-11 h-11 rounded-full bg-surface/15 hover:bg-surface/25 border border-surface/25 text-on-navy flex items-center justify-center transition-colors duration-state-change" aria-label="이전 배너">
+                <span class="material-symbols-outlined text-[20px]">chevron_left</span>
+              </button>
+              <button type="button" id="hero-pause-btn" onclick="toggleHeroAutoplay()" class="w-11 h-11 rounded-full bg-surface/15 hover:bg-surface/25 border border-surface/25 text-on-navy flex items-center justify-center transition-colors duration-state-change" aria-label="자동 재생 일시정지">
+                <span id="hero-pause-icon" class="material-symbols-outlined text-[20px]">pause</span>
+              </button>
+              <button type="button" onclick="nextHeroSlide()" class="w-11 h-11 rounded-full bg-surface/15 hover:bg-surface/25 border border-surface/25 text-on-navy flex items-center justify-center transition-colors duration-state-change" aria-label="다음 배너">
+                <span class="material-symbols-outlined text-[20px]">chevron_right</span>
+              </button>
+            </div>
+          </div>
+        </section>
+
+        <!-- Live Status Strip: 2x2 on Mobile/Small Desktop, 4 Columns on xl+ -->
+        <section class="grid grid-cols-2 xl:grid-cols-4 gap-sm lg:gap-md" aria-label="실시간 운영 현황">
+          <div class="bg-surface border border-outline rounded-xl p-md flex items-center justify-between shadow-sm">
+            <div class="flex flex-col gap-xs">
+              <span class="font-caption text-caption text-gray-500" data-design-text-token="caption">모집 중 공고</span>
+              <span class="font-headline text-headline-sm lg:text-headline-md text-navy tabular-nums" data-design-text-token="headline-md">3건</span>
+            </div>
+            <div class="w-9 h-9 lg:w-10 lg:h-10 rounded-lg bg-primary-tint flex items-center justify-center shrink-0">
+              <span class="material-symbols-outlined text-navy text-[18px] lg:text-[20px]">campaign</span>
+            </div>
+          </div>
+
+          <div class="bg-surface border border-outline rounded-xl p-md flex items-center justify-between shadow-sm">
+            <div class="flex flex-col gap-xs">
+              <span class="font-caption text-caption text-gray-500" data-design-text-token="caption">오늘 교육</span>
+              <span class="font-headline text-headline-sm lg:text-headline-md text-navy tabular-nums" data-design-text-token="headline-md">12개</span>
+            </div>
+            <div class="w-9 h-9 lg:w-10 lg:h-10 rounded-lg bg-primary-tint flex items-center justify-center shrink-0">
+              <span class="material-symbols-outlined text-navy text-[18px] lg:text-[20px]">school</span>
+            </div>
+          </div>
+
+          <div class="bg-surface border border-outline rounded-xl p-md flex items-center justify-between shadow-sm">
+            <div class="flex flex-col gap-xs">
+              <span class="font-caption text-caption text-gray-500" data-design-text-token="caption">SLW</span>
+              <span class="font-headline text-headline-sm lg:text-headline-md text-navy tabular-nums" data-design-text-token="headline-md">D-180</span>
+            </div>
+            <div class="w-9 h-9 lg:w-10 lg:h-10 rounded-lg bg-success-container flex items-center justify-center shrink-0">
+              <span class="material-symbols-outlined text-success text-[18px] lg:text-[20px]">event_available</span>
+            </div>
+          </div>
+
+          <div class="bg-surface border border-outline rounded-xl p-md flex items-center justify-between shadow-sm">
+            <div class="flex flex-col gap-xs">
+              <span class="font-caption text-caption text-gray-500" data-design-text-token="caption">협업 제안</span>
+              <span class="font-headline text-headline-sm lg:text-headline-md text-navy" data-design-text-token="headline-md">접수 중</span>
+            </div>
+            <div class="w-9 h-9 lg:w-10 lg:h-10 rounded-lg bg-gray-50 border border-outline flex items-center justify-center shrink-0">
+              <span class="material-symbols-outlined text-navy text-[18px] lg:text-[20px]">handshake</span>
+            </div>
+          </div>
+        </section>
+
+        <!-- 4대 핵심 사업: 2x2 on Mobile, 4 Columns on Desktop -->
+        <section class="flex flex-col gap-sm lg:gap-md">
+          <div class="flex items-center justify-between">
+            <h2 class="font-headline text-headline-sm lg:text-headline-md text-navy" data-design-text-token="headline-md">4대 핵심 사업</h2>
+            <a href="#" class="min-h-[44px] lg:min-h-0 font-label text-label-sm lg:text-label-md text-navy inline-flex items-center gap-xs" data-design-text-token="label-md">
+              전체보기 <span class="lg:hidden">+</span><span class="hidden lg:inline-block material-symbols-outlined text-[18px]">arrow_forward</span>
+            </a>
+          </div>
+
+          <div class="grid grid-cols-2 xl:grid-cols-4 gap-sm lg:gap-md items-stretch">
+            <div class="h-full bg-surface border border-outline rounded-xl p-md lg:p-lg shadow-sm flex flex-col justify-between gap-sm lg:gap-md hover:border-primary hover:shadow-md transition-all duration-state-change">
+              <div class="flex flex-col gap-xs lg:gap-sm">
+                <div class="flex items-center justify-between gap-xs lg:gap-sm">
+                  <span class="px-xs lg:px-sm py-0.5 lg:py-xs rounded-sm bg-primary-tint font-label text-label-sm text-navy truncate" data-design-text-token="label-sm">서울시·자치구</span>
+                  <span class="w-6 h-6 lg:w-8 lg:h-8 rounded lg:rounded-lg bg-primary-tint flex items-center justify-center shrink-0">
+                    <span class="material-symbols-outlined text-navy text-[14px] lg:text-[18px]">account_balance</span>
+                  </span>
+                </div>
+                <h3 class="font-headline text-headline-sm text-navy" data-design-text-token="headline-sm">AI행정혁신</h3>
+                <p class="font-caption lg:font-body text-caption lg:text-body-sm text-gray-700 truncate lg:whitespace-normal lg:text-balance" data-design-text-token="body-sm">공공 행정 업무 자동화와 데이터 기반 정책 모델을 보급합니다.</p>
+              </div>
+              <div class="pt-xs lg:pt-sm border-t border-outline flex items-baseline justify-between">
+                <span class="font-caption text-caption text-gray-500 lg:text-gray-700" data-design-text-token="caption">실증 과제</span>
+                <span class="font-label text-label-lg lg:font-headline lg:text-headline-md text-navy tabular-nums" data-design-text-token="headline-md">42건</span>
+              </div>
+            </div>
+
+            <div class="h-full bg-surface border border-outline rounded-xl p-md lg:p-lg shadow-sm flex flex-col justify-between gap-sm lg:gap-md hover:border-primary hover:shadow-md transition-all duration-state-change">
+              <div class="flex flex-col gap-xs lg:gap-sm">
+                <div class="flex items-center justify-between gap-xs lg:gap-sm">
+                  <span class="px-xs lg:px-sm py-0.5 lg:py-xs rounded-sm bg-primary-tint font-label text-label-sm text-navy truncate" data-design-text-token="label-sm">전 세대 시민</span>
+                  <span class="w-6 h-6 lg:w-8 lg:h-8 rounded lg:rounded-lg bg-primary-tint flex items-center justify-center shrink-0">
+                    <span class="material-symbols-outlined text-navy text-[14px] lg:text-[18px]">diversity_3</span>
+                  </span>
+                </div>
+                <h3 class="font-headline text-headline-sm text-navy" data-design-text-token="headline-sm">시민 AI 동행</h3>
+                <p class="font-caption lg:font-body text-caption lg:text-body-sm text-gray-700 truncate lg:whitespace-normal lg:text-balance" data-design-text-token="body-sm">디지털배움터와 찾아가는 AI 체험 교육을 운영합니다.</p>
+              </div>
+              <div class="pt-xs lg:pt-sm border-t border-outline flex items-baseline justify-between">
+                <span class="font-caption text-caption text-gray-500 lg:text-gray-700" data-design-text-token="caption">연간 수료</span>
+                <span class="font-label text-label-lg lg:font-headline lg:text-headline-md text-navy tabular-nums" data-design-text-token="headline-md">18,500명</span>
+              </div>
+            </div>
+
+            <div class="h-full bg-surface border border-outline rounded-xl p-md lg:p-lg shadow-sm flex flex-col justify-between gap-sm lg:gap-md hover:border-primary hover:shadow-md transition-all duration-state-change">
+              <div class="flex flex-col gap-xs lg:gap-sm">
+                <div class="flex items-center justify-between gap-xs lg:gap-sm">
+                  <span class="px-xs lg:px-sm py-0.5 lg:py-xs rounded-sm bg-primary-tint font-label text-label-sm text-navy truncate" data-design-text-token="label-sm">글로벌 도시</span>
+                  <span class="w-6 h-6 lg:w-8 lg:h-8 rounded lg:rounded-lg bg-primary-tint flex items-center justify-center shrink-0">
+                    <span class="material-symbols-outlined text-navy text-[14px] lg:text-[18px]">public</span>
+                  </span>
+                </div>
+                <h3 class="font-headline text-headline-sm text-navy" data-design-text-token="headline-sm">스마트시티 글로벌</h3>
+                <p class="font-caption lg:font-body text-caption lg:text-body-sm text-gray-700 truncate lg:whitespace-normal lg:text-balance" data-design-text-token="body-sm">SLW와 국제 AI 도시 네트워크로 서울 모델을 확산합니다.</p>
+              </div>
+              <div class="pt-xs lg:pt-sm border-t border-outline flex items-baseline justify-between">
+                <span class="font-caption text-caption text-gray-500 lg:text-gray-700" data-design-text-token="caption">협력 도시</span>
+                <span class="font-label text-label-lg lg:font-headline lg:text-headline-md text-navy tabular-nums" data-design-text-token="headline-md">28개국</span>
+              </div>
+            </div>
+
+            <div class="h-full bg-surface border border-outline rounded-xl p-md lg:p-lg shadow-sm flex flex-col justify-between gap-sm lg:gap-md hover:border-primary hover:shadow-md transition-all duration-state-change">
+              <div class="flex flex-col gap-xs lg:gap-sm">
+                <div class="flex items-center justify-between gap-xs lg:gap-sm">
+                  <span class="px-xs lg:px-sm py-0.5 lg:py-xs rounded-sm bg-primary-tint font-label text-label-sm text-navy truncate" data-design-text-token="label-sm">AI 기업·스타트업</span>
+                  <span class="w-6 h-6 lg:w-8 lg:h-8 rounded lg:rounded-lg bg-primary-tint flex items-center justify-center shrink-0">
+                    <span class="material-symbols-outlined text-navy text-[14px] lg:text-[18px]">rocket_launch</span>
+                  </span>
+                </div>
+                <h3 class="font-headline text-headline-sm text-navy" data-design-text-token="headline-sm">AI 생태계</h3>
+                <p class="font-caption lg:font-body text-caption lg:text-body-sm text-gray-700 truncate lg:whitespace-normal lg:text-balance" data-design-text-token="body-sm">실증 테스트베드와 연구 인프라를 개방해 성장을 지원합니다.</p>
+              </div>
+              <div class="pt-xs lg:pt-sm border-t border-outline flex items-baseline justify-between">
+                <span class="font-caption text-caption text-gray-500 lg:text-gray-700" data-design-text-token="caption">지원 기업</span>
+                <span class="font-label text-label-lg lg:font-headline lg:text-headline-md text-navy tabular-nums" data-design-text-token="headline-md">160개사</span>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- 서울AI재단 소식 (Responsive Tabs + 1-col Mobile / 2-col Tablet / 3-col Desktop) -->
+        <section class="flex flex-col gap-sm lg:gap-md">
+          <div class="flex flex-col lg:flex-row lg:items-end lg:justify-between lg:border-b lg:border-outline">
+            <div class="flex items-center justify-between lg:justify-start lg:gap-xl">
+              <h2 class="font-headline text-headline-sm lg:text-headline-md text-navy lg:pb-sm" data-design-text-token="headline-md">서울AI재단 소식</h2>
+              <a href="#" class="lg:hidden min-h-[44px] inline-flex items-center font-label text-label-sm text-navy" data-design-text-token="label-sm">더보기 +</a>
+              <div class="hidden lg:flex items-center gap-lg">
+                <button type="button" class="pb-sm border-b-2 border-primary font-label text-label-md text-navy" data-design-text-token="label-md">전체</button>
+                <button type="button" class="pb-sm border-b-2 border-transparent font-body text-body-sm text-gray-700 hover:text-navy" data-design-text-token="body-sm">행사교육</button>
+                <button type="button" class="pb-sm border-b-2 border-transparent font-body text-body-sm text-gray-700 hover:text-navy" data-design-text-token="body-sm">사업공고</button>
+                <button type="button" class="pb-sm border-b-2 border-transparent font-body text-body-sm text-gray-700 hover:text-navy" data-design-text-token="body-sm">보도자료</button>
+              </div>
+            </div>
+            <!-- Mobile Horizontal Tabs -->
+            <div class="flex lg:hidden items-center gap-md overflow-x-auto no-scrollbar border-b border-outline">
+              <button type="button" class="min-h-[44px] shrink-0 border-b-2 border-primary font-label text-label-md text-navy px-xs" data-design-text-token="label-md">전체</button>
+              <button type="button" class="min-h-[44px] shrink-0 border-b-2 border-transparent font-body text-body-sm text-gray-500 px-xs" data-design-text-token="body-sm">행사교육</button>
+              <button type="button" class="min-h-[44px] shrink-0 border-b-2 border-transparent font-body text-body-sm text-gray-500 px-xs" data-design-text-token="body-sm">사업공고</button>
+              <button type="button" class="min-h-[44px] shrink-0 border-b-2 border-transparent font-body text-body-sm text-gray-500 px-xs" data-design-text-token="body-sm">보도자료</button>
+            </div>
+            <a href="#" class="hidden lg:inline-flex pb-sm font-label text-label-sm text-navy items-center gap-xs" data-design-text-token="label-sm">더보기 +</a>
+          </div>
+
+          <div class="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-sm lg:gap-md items-stretch">
+            <article class="h-full bg-surface border border-outline rounded-xl overflow-hidden shadow-sm hover:border-primary hover:shadow-md transition-all duration-state-change flex flex-col">
+              <div class="h-36 w-full overflow-hidden bg-gray-200 shrink-0">
+                <img src="./images/news_public_data.jpg" alt="서울시 공공데이터 기반 AI 서비스 실증" class="w-full h-full object-cover">
+              </div>
+              <div class="p-md lg:p-lg flex-1 flex flex-col justify-between gap-sm lg:gap-md">
+                <div class="flex flex-col gap-xs lg:gap-sm">
+                  <div class="flex items-center justify-between gap-sm">
+                    <span class="inline-flex items-center gap-xs px-sm py-xs rounded-full bg-primary-tint text-navy font-label text-label-sm">
+                      <span class="w-1.5 h-1.5 rounded-full bg-primary"></span>
+                      <span data-design-text-token="label-sm">모집 중</span>
+                    </span>
+                    <span class="font-label text-label-sm text-navy" data-design-text-token="label-sm">사업공고</span>
+                  </div>
+                  <h3 class="font-headline text-headline-sm text-gray-900 line-clamp-2 pt-xs lg:pt-0" data-design-text-token="headline-sm">2026년 서울시 공공데이터 기반 AI 서비스 실증 지원사업 공모</h3>
+                  <p class="font-body text-body-sm text-gray-700 truncate" data-design-text-token="body-sm">공공 현안 해결형 AI 솔루션 보유 기업 대상 실증 지원</p>
+                </div>
+                <div class="pt-xs lg:pt-sm lg:border-t lg:border-outline flex items-center justify-between">
+                  <span class="font-caption text-caption text-gray-700 tabular-nums" data-design-text-token="caption">2026.12.22</span>
+                  <span class="hidden lg:inline-block material-symbols-outlined text-gray-700 text-[18px]">arrow_forward</span>
+                </div>
+              </div>
+            </article>
+
+            <article class="h-full bg-surface border border-outline rounded-xl overflow-hidden shadow-sm hover:border-primary hover:shadow-md transition-all duration-state-change flex flex-col">
+              <div class="h-36 w-full overflow-hidden bg-gray-200 shrink-0">
+                <img src="./images/news_youth_academy.jpg" alt="서울 청년 AI 아카데미 교육 현장" class="w-full h-full object-cover">
+              </div>
+              <div class="p-md lg:p-lg flex-1 flex flex-col justify-between gap-sm lg:gap-md">
+                <div class="flex flex-col gap-xs lg:gap-sm">
+                  <div class="flex items-center justify-between gap-sm">
+                    <span class="inline-flex items-center gap-xs px-sm py-xs rounded-full bg-warning-container text-on-warning-container font-label text-label-sm">
+                      <span class="w-1.5 h-1.5 rounded-full bg-warning"></span>
+                      <span data-design-text-token="label-sm">마감 임박 D-3</span>
+                    </span>
+                    <span class="font-label text-label-sm text-navy" data-design-text-token="label-sm">행사교육</span>
+                  </div>
+                  <h3 class="font-headline text-headline-sm text-gray-900 line-clamp-2 pt-xs lg:pt-0" data-design-text-token="headline-sm">2026 동계 서울 청년 AI 아카데미 집중 과정 교육생 모집</h3>
+                  <p class="font-body text-body-sm text-gray-700 truncate" data-design-text-token="body-sm">생성형 AI 모델링 및 데이터 엔지니어링 실무 교육</p>
+                </div>
+                <div class="pt-xs lg:pt-sm lg:border-t lg:border-outline flex items-center justify-between">
+                  <span class="font-caption text-caption text-gray-700 tabular-nums" data-design-text-token="caption">2026.12.19</span>
+                  <span class="hidden lg:inline-block material-symbols-outlined text-gray-700 text-[18px]">arrow_forward</span>
+                </div>
+              </div>
+            </article>
+
+            <article class="h-full bg-surface border border-outline rounded-xl overflow-hidden shadow-sm hover:border-primary hover:shadow-md transition-all duration-state-change flex flex-col">
+              <div class="h-36 w-full overflow-hidden bg-gray-200 shrink-0">
+                <img src="./images/news_ai_hub.jpg" alt="서울AI허브 입주기업 지원센터" class="w-full h-full object-cover">
+              </div>
+              <div class="p-md lg:p-lg flex-1 flex flex-col justify-between gap-sm lg:gap-md">
+                <div class="flex flex-col gap-xs lg:gap-sm">
+                  <div class="flex items-center justify-between gap-sm">
+                    <span class="inline-flex items-center gap-xs px-sm py-xs rounded-full bg-gray-50 border border-outline text-navy font-label text-label-sm">
+                      <span class="w-1.5 h-1.5 rounded-full bg-navy"></span>
+                      <span data-design-text-token="label-sm">접수 예정</span>
+                    </span>
+                    <span class="font-label text-label-sm text-navy" data-design-text-token="label-sm">사업공고</span>
+                  </div>
+                  <h3 class="font-headline text-headline-sm text-gray-900 line-clamp-2 pt-xs lg:pt-0" data-design-text-token="headline-sm">서울AI허브 하반기 신규 입주기업 최종 선정 결과 안내</h3>
+                  <p class="font-body text-body-sm text-gray-700 truncate" data-design-text-token="body-sm">유망 AI 스타트업 18개사 선정 및 입주 오리엔테이션 공지</p>
+                </div>
+                <div class="pt-xs lg:pt-sm lg:border-t lg:border-outline flex items-center justify-between">
+                  <span class="font-caption text-caption text-gray-700 tabular-nums" data-design-text-token="caption">2026.12.10</span>
+                  <span class="hidden lg:inline-block material-symbols-outlined text-gray-700 text-[18px]">arrow_forward</span>
+                </div>
+              </div>
+            </article>
+          </div>
+        </section>
+
+        <!-- Newsletter Strip (Responsive Stack -> Row) -->
+        <section class="w-full bg-surface border border-outline rounded-2xl lg:rounded-xl p-md lg:p-lg shadow-sm lg:shadow-none flex flex-col lg:flex-row lg:items-center lg:justify-between gap-sm lg:gap-lg">
+          <div class="flex items-center gap-sm lg:gap-md">
+            <div class="w-10 h-10 lg:w-11 lg:h-11 rounded-lg bg-primary-tint flex items-center justify-center shrink-0">
+              <span class="material-symbols-outlined text-navy text-[20px] lg:text-[22px]">mail</span>
+            </div>
+            <div class="flex flex-col gap-xs">
+              <h2 class="font-headline text-headline-sm text-navy" data-design-text-token="headline-sm">서울AI재단 뉴스레터 구독하기</h2>
+              <p class="font-caption lg:font-body text-caption lg:text-body-sm text-gray-700 text-balance" data-design-text-token="body-sm">매월 새로운 AI 정책 리포트와 지원사업 모집 일정을 받아보세요.</p>
+            </div>
+          </div>
+
+          <form class="flex flex-col sm:flex-row items-stretch sm:items-center gap-xs sm:gap-sm shrink-0" onsubmit="event.preventDefault();">
+            <input type="email" placeholder="이메일 주소를 입력해 주세요" class="w-full sm:w-72 min-h-[44px] px-md py-sm rounded-lg lg:rounded-md border border-outline-strong bg-gray-50 text-body-sm text-gray-900 focus:outline-none focus:border-primary focus:ring-1 focus:ring-primary">
+            <button type="submit" class="w-full sm:w-auto min-h-[44px] px-lg py-sm rounded-lg lg:rounded-md bg-navy text-on-navy font-label text-label-md hover:opacity-90 transition-opacity duration-state-change">
+              <span data-design-text-token="label-md">구독하기</span>
+            </button>
+          </form>
+        </section>
+
+      </div>
+
+      <!-- Footer at Bottom of Scroll Area (Responsive + Bottom Clearance for Floating Search Bar) -->
+      <footer class="w-full bg-navy text-on-navy border-t border-surface/15 px-md lg:px-xl pt-lg pb-44 flex flex-col lg:flex-row lg:items-center lg:justify-between gap-md lg:gap-lg">
+        <div class="flex flex-col gap-xs">
+          <div class="flex flex-wrap items-center gap-md font-caption text-caption text-gray-200">
+            <a href="#" class="min-h-[44px] lg:min-h-0 inline-flex items-center font-label text-label-sm text-on-navy hover:underline" data-design-text-token="label-sm">개인정보처리방침</a>
+            <span class="hidden lg:inline text-surface/30">|</span>
+            <a href="#" class="min-h-[44px] lg:min-h-0 inline-flex items-center hover:text-on-navy" data-design-text-token="caption">이용약관</a>
+            <span class="hidden lg:inline text-surface/30">|</span>
+            <a href="#" class="min-h-[44px] lg:min-h-0 inline-flex items-center hover:text-on-navy" data-design-text-token="caption">오시는 길</a>
+            <span class="hidden lg:inline text-surface/30">|</span>
+            <a href="#" class="min-h-[44px] lg:min-h-0 inline-flex items-center hover:text-on-navy" data-design-text-token="caption">사이트맵</a>
+          </div>
+          <p class="font-caption text-caption text-gray-200 tabular-nums border-t border-surface/15 pt-md lg:border-t-0 lg:pt-0" data-design-text-token="caption">서울특별시 마포구 매봉산로31 에스플렉스센터 스마티움 16층  |  TEL 02-570-4600</p>
+        </div>
+        <p class="font-caption text-caption text-gray-200" data-design-text-token="caption">© Seoul AI Foundation. All rights reserved.</p>
+      </footer>
+
+      <!-- Floating AI Search Bar (Always Fixed Near Bottom of Viewport, Responsive Mobile & Desktop) -->
+      <div class="fixed bottom-4 lg:bottom-9 left-0 right-0 z-40 pointer-events-none">
+        <div class="w-full max-w-[1440px] mx-auto flex">
+          <div id="floating-search-spacer" class="hidden lg:block w-[280px] shrink-0 transition-[width] duration-300 ease-[cubic-bezier(0.2,0,0,1)]" aria-hidden="true"></div>
+          <div class="flex-1 min-w-0 px-4 lg:px-xl flex justify-center">
+            <div class="w-full max-w-[860px] bg-primary-tint/95 backdrop-blur-md border border-primary/35 rounded-2xl p-sm lg:p-md shadow-[0_22px_50px_-8px_rgba(11,42,74,0.34),0_10px_22px_-6px_rgba(11,42,74,0.20)] ring-1 ring-navy/10 pointer-events-auto flex flex-col items-center gap-sm">
+              <!-- Example Question Chips: Horizontal Scroll on Mobile, Centered Row on Desktop -->
+              <div class="w-full flex items-center gap-xs lg:gap-sm overflow-x-auto no-scrollbar lg:flex-wrap lg:justify-center">
+                <button type="button" onclick="setWorkspaceQuestion(this)" class="shrink-0 min-h-[40px] lg:min-h-0 px-md py-xs rounded-full bg-surface border border-outline text-navy font-label text-label-sm hover:border-primary hover:bg-primary-tint transition-colors duration-state-change inline-flex items-center gap-xs shadow-sm whitespace-nowrap">
+                  <span class="material-symbols-outlined text-[14px] lg:text-[15px] text-navy">auto_awesome</span>
+                  <span data-design-text-token="label-sm">가까운 AI 교육 어디서 받아요?</span>
+                </button>
+                <button type="button" onclick="setWorkspaceQuestion(this)" class="shrink-0 min-h-[40px] lg:min-h-0 px-md py-xs rounded-full bg-surface border border-outline text-navy font-label text-label-sm hover:border-primary hover:bg-primary-tint transition-colors duration-state-change inline-flex items-center gap-xs shadow-sm whitespace-nowrap">
+                  <span class="material-symbols-outlined text-[14px] lg:text-[15px] text-navy">auto_awesome</span>
+                  <span data-design-text-token="label-sm">모집 중인 사업공고 알려줘</span>
+                </button>
+                <button type="button" onclick="setWorkspaceQuestion(this)" class="shrink-0 min-h-[40px] lg:min-h-0 px-md py-xs rounded-full bg-surface border border-outline text-navy font-label text-label-sm hover:border-primary hover:bg-primary-tint transition-colors duration-state-change inline-flex items-center gap-xs shadow-sm whitespace-nowrap">
+                  <span class="material-symbols-outlined text-[14px] lg:text-[15px] text-navy">auto_awesome</span>
+                  <span data-design-text-token="label-sm">우리 회사 협업 제안은요?</span>
+                </button>
+              </div>
+
+              <!-- Large White Rounded Input Bar -->
+              <form class="w-full min-h-[52px] bg-surface rounded-full p-1 pl-md lg:p-2 lg:pl-lg shadow-md border border-outline flex items-center gap-sm lg:gap-md" onsubmit="event.preventDefault();">
+                <span class="hidden lg:inline-block material-symbols-outlined text-navy text-[20px] shrink-0">chat_bubble_outline</span>
+                <label for="workspace-ai-input" class="sr-only">서울AI재단 AI 도우미 질문 입력</label>
+                <input id="workspace-ai-input" type="text" placeholder="무엇을 도와드릴까요? AI 교육, 사업공고, 협업 제안을 검색하세요" class="flex-1 min-w-0 min-h-[44px] lg:min-h-0 bg-transparent border-0 text-body-sm lg:text-body-md text-gray-900 placeholder:text-gray-500 focus:outline-none focus:ring-0 lg:py-sm">
+                <button type="submit" class="w-11 h-11 rounded-full bg-primary text-on-primary flex items-center justify-center hover:opacity-95 transition-opacity duration-state-change shrink-0" aria-label="질문 전송">
+                  <span class="material-symbols-outlined text-[20px]">arrow_upward</span>
+                </button>
+              </form>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </main>
+
+    </div>
+
+  </div>
+  <script>
+    function toggleDesktopSidebar() {
+      var sidebar = document.getElementById('desktop-sidebar');
+      var openBtn = document.getElementById('sidebar-open-btn');
+      var searchSpacer = document.getElementById('floating-search-spacer');
+      if (!sidebar || !openBtn) return;
+
+      var willCollapse = !sidebar.classList.contains('w-0');
+
+      if (willCollapse) {
+        sidebar.classList.remove('w-[280px]', 'opacity-100', 'border-r');
+        sidebar.classList.add('w-0', 'opacity-0', 'border-r-0', 'pointer-events-none');
+        sidebar.setAttribute('aria-hidden', 'true');
+        sidebar.inert = true;
+
+        openBtn.classList.remove('opacity-0', 'scale-90', 'pointer-events-none');
+        openBtn.classList.add('opacity-100', 'scale-100', 'pointer-events-auto');
+        openBtn.removeAttribute('aria-hidden');
+        openBtn.removeAttribute('tabindex');
+
+        if (searchSpacer) {
+          searchSpacer.classList.remove('w-[280px]');
+          searchSpacer.classList.add('w-0');
+        }
+      } else {
+        sidebar.classList.remove('w-0', 'opacity-0', 'border-r-0', 'pointer-events-none');
+        sidebar.classList.add('w-[280px]', 'opacity-100', 'border-r');
+        sidebar.removeAttribute('aria-hidden');
+        sidebar.inert = false;
+
+        openBtn.classList.remove('opacity-100', 'scale-100', 'pointer-events-auto');
+        openBtn.classList.add('opacity-0', 'scale-90', 'pointer-events-none');
+        openBtn.setAttribute('aria-hidden', 'true');
+        openBtn.setAttribute('tabindex', '-1');
+
+        if (searchSpacer) {
+          searchSpacer.classList.remove('w-0');
+          searchSpacer.classList.add('w-[280px]');
+        }
+      }
+    }
+
+    function toggleMobileDrawer(forceOpen) {
+      var drawer = document.getElementById('mobile-drawer');
+      var backdrop = document.getElementById('mobile-drawer-backdrop');
+      if (!drawer || !backdrop) return;
+
+      var isClosed = drawer.classList.contains('-translate-x-full');
+      var willOpen = typeof forceOpen === 'boolean' ? forceOpen : isClosed;
+
+      if (willOpen) {
+        drawer.classList.remove('-translate-x-full');
+        drawer.classList.add('translate-x-0');
+        drawer.removeAttribute('aria-hidden');
+        drawer.inert = false;
+
+        backdrop.classList.remove('opacity-0', 'pointer-events-none');
+        backdrop.classList.add('opacity-100', 'pointer-events-auto');
+        document.body.style.overflow = 'hidden';
+      } else {
+        drawer.classList.remove('translate-x-0');
+        drawer.classList.add('-translate-x-full');
+        drawer.setAttribute('aria-hidden', 'true');
+        drawer.inert = true;
+
+        backdrop.classList.remove('opacity-100', 'pointer-events-auto');
+        backdrop.classList.add('opacity-0', 'pointer-events-none');
+        document.body.style.overflow = '';
+      }
+    }
+
+    function focusFloatingSearch() {
+      var input = document.getElementById('workspace-ai-input');
+      if (input) input.focus();
+    }
+
+    function setWorkspaceQuestion(btn) {
+      var input = document.getElementById('workspace-ai-input');
+      var label = btn.querySelector('[data-design-text-token]');
+      if (input && label) {
+        input.value = label.textContent.trim();
+        input.focus();
+      }
+    }
+
+    (function () {
+      var currentSlide = 0;
+      var totalSlides = 4;
+      var isPaused = false;
+      var isHovered = false;
+      var timer = null;
+      var touchStartX = 0;
+
+      function renderHeroSlide() {
+        var track = document.getElementById('hero-track');
+        var slides = document.querySelectorAll('#hero-carousel .hero-slide');
+        var desktopDots = document.querySelectorAll('#hero-carousel .hero-dot');
+        var mobileDots = document.querySelectorAll('#hero-carousel .mobile-hero-dot .dot-pill');
+        var indicator = document.getElementById('hero-page-indicator');
+
+        if (track) {
+          track.style.transform = 'translateX(-' + (currentSlide * 100) + '%)';
+        }
+
+        slides.forEach(function (el, idx) {
+          var isActive = idx === currentSlide;
+          el.setAttribute('aria-hidden', isActive ? 'false' : 'true');
+          el.inert = !isActive;
+
+          var content = el.querySelector('.hero-slide-content');
+          if (content) {
+            if (isActive) {
+              content.classList.remove('opacity-0', 'translate-y-3');
+              content.classList.add('opacity-100', 'translate-y-0');
+            } else {
+              content.classList.remove('opacity-100', 'translate-y-0');
+              content.classList.add('opacity-0', 'translate-y-3');
+            }
+          }
+        });
+
+        desktopDots.forEach(function (dot, idx) {
+          if (idx === currentSlide) {
+            dot.classList.remove('w-2.5', 'bg-surface/40');
+            dot.classList.add('w-6', 'bg-primary');
+          } else {
+            dot.classList.remove('w-6', 'bg-primary');
+            dot.classList.add('w-2.5', 'bg-surface/40');
+          }
+        });
+
+        mobileDots.forEach(function (pill, idx) {
+          if (idx === currentSlide) {
+            pill.classList.remove('w-2', 'bg-surface/40');
+            pill.classList.add('w-6', 'bg-primary');
+          } else {
+            pill.classList.remove('w-6', 'bg-primary');
+            pill.classList.add('w-2', 'bg-surface/40');
+          }
+        });
+
+        if (indicator) {
+          indicator.textContent = (currentSlide + 1) + '/' + totalSlides;
+        }
+      }
+
+      function startAutoplay() {
+        if (timer) clearInterval(timer);
+        timer = setInterval(function () {
+          if (!isPaused && !isHovered) {
+            currentSlide = (currentSlide + 1) % totalSlides;
+            renderHeroSlide();
+          }
+        }, 5000);
+      }
+
+      window.goToHeroSlide = function (index) {
+        currentSlide = (index + totalSlides) % totalSlides;
+        renderHeroSlide();
+      };
+
+      window.nextHeroSlide = function () {
+        currentSlide = (currentSlide + 1) % totalSlides;
+        renderHeroSlide();
+      };
+
+      window.prevHeroSlide = function () {
+        currentSlide = (currentSlide - 1 + totalSlides) % totalSlides;
+        renderHeroSlide();
+      };
+
+      window.toggleHeroAutoplay = function () {
+        isPaused = !isPaused;
+        var icon = document.getElementById('hero-pause-icon');
+        var btn = document.getElementById('hero-pause-btn');
+        var mIcon = document.getElementById('mobile-hero-pause-icon');
+        var mBtn = document.getElementById('mobile-hero-pause-btn');
+        var label = isPaused ? '자동 재생 시작' : '자동 재생 일시정지';
+        var iconName = isPaused ? 'play_arrow' : 'pause';
+
+        if (icon) icon.textContent = iconName;
+        if (btn) btn.setAttribute('aria-label', label);
+        if (mIcon) mIcon.textContent = iconName;
+        if (mBtn) mBtn.setAttribute('aria-label', label);
+      };
+
+      var carousel = document.getElementById('hero-carousel');
+      if (carousel) {
+        carousel.addEventListener('mouseenter', function () { isHovered = true; });
+        carousel.addEventListener('mouseleave', function () { isHovered = false; });
+
+        carousel.addEventListener('touchstart', function (e) {
+          if (e.touches && e.touches.length > 0) {
+            touchStartX = e.touches[0].clientX;
+          }
+        }, { passive: true });
+
+        carousel.addEventListener('touchend', function (e) {
+          if (e.changedTouches && e.changedTouches.length > 0) {
+            var deltaX = e.changedTouches[0].clientX - touchStartX;
+            if (Math.abs(deltaX) > 36) {
+              if (deltaX < 0) {
+                currentSlide = (currentSlide + 1) % totalSlides;
+              } else {
+                currentSlide = (currentSlide - 1 + totalSlides) % totalSlides;
+              }
+              renderHeroSlide();
+            }
+          }
+        }, { passive: true });
+      }
+
+      document.addEventListener('keydown', function (e) {
+        if (e.key === 'Escape') {
+          toggleMobileDrawer(false);
+        }
+      });
+
+      renderHeroSlide();
+      startAutoplay();
+    })();
+  </script>
+
+
+</body></html>
