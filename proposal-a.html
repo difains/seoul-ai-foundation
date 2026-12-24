@@ -1,0 +1,673 @@
+<!DOCTYPE html><html lang="ko"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>서울AI재단 홈페이지 (레퍼런스 시안)</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="276a9113958c9a1f===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#14AEF2',
+        'on-primary': '#0B2A4A',
+        'primary-tint': '#E5F2FF',
+        'primary-deep': '#007FB3',
+        'on-primary-deep': '#060606',
+        'navy': '#0B2A4A',
+        'on-navy': '#FFFFFF',
+        'success': '#15803D',
+        'on-success': '#FFFFFF',
+        'success-container': '#DCFCE7',
+        'on-success-container': '#14532D',
+        'warning': '#B45309',
+        'on-warning': '#FFFFFF',
+        'warning-container': '#FEF3C7',
+        'on-warning-container': '#78350F',
+        'danger': '#DC2626',
+        'on-danger': '#FFFFFF',
+        'danger-container': '#FEE2E2',
+        'on-danger-container': '#7F1D1D',
+        'gray-900': '#111827',
+        'gray-700': '#374151',
+        'gray-500': '#6B7280',
+        'gray-200': '#E5E7EB',
+        'gray-50': '#F9FAFB',
+        'surface': '#FFFFFF',
+        'on-surface': '#111827',
+        'surface-variant': '#F9FAFB',
+        'on-surface-variant': '#374151',
+        'outline': '#E5E7EB',
+        'outline-strong': '#CBD5E1',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '6px',
+        'md': '8px',
+        'lg': '12px',
+        'xl': '16px',
+        'full': '9999px',
+      },
+      spacing: {
+        'xs': '4px',
+        'sm': '8px',
+        'md': '16px',
+        'lg': '24px',
+        'xl': '32px',
+        '2xl': '48px',
+        'section': '40px',
+      },
+      fontFamily: {
+        'sans': ['"Pretendard GOV"', 'Pretendard', '-apple-system', 'BlinkMacSystemFont', 'system-ui', 'Roboto', '"Helvetica Neue"', '"Segoe UI"', '"Apple SD Gothic Neo"', '"Malgun Gothic"', 'sans-serif'],
+        'headline': ['"Pretendard GOV"', 'Pretendard', 'sans-serif'],
+        'body': ['"Pretendard GOV"', 'Pretendard', 'sans-serif'],
+        'caption': ['"Pretendard GOV"', 'Pretendard', 'sans-serif'],
+        'label': ['"Pretendard GOV"', 'Pretendard', 'sans-serif'],
+        'mono': ['"JetBrains Mono"', 'monospace'],
+      },
+      fontSize: {
+        'headline-lg': ['32px', { lineHeight: '44px', letterSpacing: '-0.02em', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '34px', letterSpacing: '-0.015em', fontWeight: '700' }],
+        'headline-sm': ['18px', { lineHeight: '28px', letterSpacing: '-0.01em', fontWeight: '600' }],
+        'body-md': ['16px', { lineHeight: '26px', letterSpacing: '0em', fontWeight: '400' }],
+        'body-sm': ['14px', { lineHeight: '22px', letterSpacing: '0em', fontWeight: '400' }],
+        'caption': ['13px', { lineHeight: '20px', letterSpacing: '0em', fontWeight: '400' }],
+        'label-lg': ['15px', { lineHeight: '20px', letterSpacing: '0em', fontWeight: '600' }],
+        'label-md': ['14px', { lineHeight: '20px', letterSpacing: '0em', fontWeight: '500' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0em', fontWeight: '500' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0em', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '200ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+  <link rel="stylesheet" as="style" crossorigin href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard-gov-dynamic-subset.min.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+    body {
+      font-family: "Pretendard GOV", Pretendard, -apple-system, BlinkMacSystemFont, system-ui, Roboto, "Helvetica Neue", "Segoe UI", "Apple SD Gothic Neo", "Malgun Gothic", sans-serif;
+      background-color: #FFFFFF;
+      color: #111827;
+    }
+  </style>
+</head>
+<body class="bg-surface text-on-surface antialiased min-h-screen">
+  <div class="w-full max-w-[1440px] mx-auto bg-surface flex flex-col min-h-screen">
+
+    <!-- 1. TOP: Seoul City Common Bar -->
+    <div class="w-full bg-surface border-b border-outline px-xl py-2">
+      <div class="max-w-[1200px] mx-auto flex items-center justify-between gap-md">
+        <div class="flex items-center gap-md">
+          <a href="#" class="inline-flex items-center gap-xs font-label text-label-sm text-navy shrink-0" aria-label="서울특별시 홈페이지">
+            <svg class="w-5 h-4 shrink-0" viewBox="0 0 28 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <circle cx="13.5" cy="4.2" r="2.3" fill="#14AEF2"></circle>
+              <path d="M5.2 7.5C8.5 9.8 11.8 10.6 14.5 10.6C17.4 10.6 20.6 9.5 23.6 6.8C21.6 10.3 18.2 12.6 14.5 12.6C10.9 12.6 7.6 10.9 5.2 7.5Z" fill="#0B2A4A"></path>
+              <path d="M13.8 12.2C15.8 14.4 16.5 17.8 15.1 21.8C13.6 19.6 13.1 16.5 12.4 13.8C11.4 16.4 9.7 19.2 7.4 21.2C9.2 18.1 10.6 14.9 11.8 12.2H13.8Z" fill="#14AEF2"></path>
+              <path d="M16.2 13.4C18.5 15.2 20.9 17.6 22.3 20.5C19.6 18.8 17.4 16.6 15.4 14.4L16.2 13.4Z" fill="#0B2A4A"></path>
+            </svg>
+            <span data-design-text-token="label-sm">서울특별시</span>
+          </a>
+          <div class="flex items-center gap-xs font-caption text-caption text-gray-500">
+            <span class="material-symbols-outlined text-[15px] text-gray-500">campaign</span>
+            <span data-design-text-token="caption">시민이 직접 뽑는 우수 창의행정 실행 정책 - 온라인 시민투표 진행 중!</span>
+          </div>
+        </div>
+
+        <nav class="flex items-center gap-md font-caption text-caption text-gray-700 shrink-0" aria-label="서울시 공통 유틸리티">
+          <a href="#" class="hover:text-navy" data-design-text-token="caption">지금 서울</a>
+          <a href="#" class="hover:text-navy" data-design-text-token="caption">응답소</a>
+          <a href="#" class="hover:text-navy" data-design-text-token="caption">정보공개</a>
+          <a href="#" class="hover:text-navy" data-design-text-token="caption">분야별정보</a>
+          <a href="#" class="hover:text-navy" data-design-text-token="caption">로그인</a>
+          <button type="button" class="inline-flex items-center gap-xs font-caption text-caption text-gray-700 hover:text-navy" aria-label="언어 선택">
+            <span class="material-symbols-outlined text-[15px]">language</span>
+            <span data-design-text-token="caption">KOR</span>
+            <span class="material-symbols-outlined text-[14px]">expand_more</span>
+          </button>
+        </nav>
+      </div>
+    </div>
+
+    <!-- 2. Main Header Navigation -->
+    <header class="w-full bg-surface border-b border-outline px-xl h-20 flex items-center">
+      <div class="w-full max-w-[1200px] mx-auto flex items-center justify-between gap-lg">
+        <a href="#" class="flex items-center gap-sm shrink-0" aria-label="서울AI재단 홈">
+          <svg class="h-8 w-auto shrink-0" viewBox="0 0 88 38" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <path d="M2 10.5C2 5.2 5.8 2 11.4 2C16.8 2 20.2 5.1 20.2 10.1H14.1C14.1 8.1 13 7 11.3 7C9.6 7 8.5 8 8.5 9.6C8.5 11.3 9.8 12.2 12.9 13.4C17.9 15.3 20.6 17.8 20.6 23.1C20.6 29.2 16.5 32.8 10.9 32.8C5.1 32.8 1.5 29.1 1.5 23.3H7.7C7.7 26.2 9 27.6 11.1 27.6C13.1 27.6 14.2 26.4 14.2 24.4C14.2 22.3 13 21.2 9.7 19.9C4.7 18 2 15.6 2 10.5Z" fill="#0B2A4A"></path>
+            <path d="M29.8 2.4H37.8L45.2 32.4H38.5L37.1 25.8H30.3L28.9 32.4H22.4L29.8 2.4ZM31.3 20.6H36.1L33.7 9.4L31.3 20.6Z" fill="#14AEF2"></path>
+            <rect x="48.2" y="2.4" width="6.8" height="30" fill="#14AEF2"></rect>
+            <path d="M58.8 2.4H75.2V8H65.6V14.5H73.8V20H65.6V32.4H58.8V2.4Z" fill="#0B2A4A"></path>
+          </svg>
+          <div class="flex flex-col leading-none">
+            <span class="font-headline text-headline-sm text-gray-900 tracking-tight leading-none" data-design-text-token="headline-sm">서울AI재단</span>
+            <span class="font-caption text-[11px] font-medium text-gray-500 tracking-tight leading-tight mt-0.5">Seoul AI Foundation</span>
+          </div>
+        </a>
+
+        <div class="flex items-center gap-2xl">
+          <nav class="flex items-center gap-xl" aria-label="주 메뉴">
+            <a href="#" class="font-label text-label-lg text-gray-900 hover:text-primary transition-colors duration-state-change" data-design-text-token="label-lg">기관소개</a>
+            <a href="#" class="font-label text-label-lg text-gray-900 hover:text-primary transition-colors duration-state-change" data-design-text-token="label-lg">사업참여</a>
+            <a href="#" class="font-label text-label-lg text-gray-900 hover:text-primary transition-colors duration-state-change" data-design-text-token="label-lg">행사신청</a>
+            <a href="#" class="font-label text-label-lg text-gray-900 hover:text-primary transition-colors duration-state-change" data-design-text-token="label-lg">자료검색</a>
+            <a href="#" class="font-label text-label-lg text-gray-900 hover:text-primary transition-colors duration-state-change" data-design-text-token="label-lg">정보공개</a>
+          </nav>
+          <button type="button" class="w-10 h-10 rounded-full hover:bg-gray-50 text-gray-900 flex items-center justify-center transition-colors duration-state-change" aria-label="통합 검색">
+            <span class="material-symbols-outlined text-[22px]">search</span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <!-- 3. Hero Banner -->
+    <section class="relative w-full min-h-[430px] bg-navy overflow-hidden flex items-center" aria-label="서울AI재단 주요 비전 배너">
+      <img src="./images/live_hero_1.jpg" alt="3D AI 로고와 서울의 미래를 상징하는 네이비 블루 그라데이션 배경" class="absolute inset-0 w-full h-full object-cover pointer-events-none">
+      <div class="absolute inset-0 bg-gradient-to-r from-navy/85 via-navy/35 to-transparent pointer-events-none"></div>
+
+      <div class="relative z-10 w-full max-w-[1200px] mx-auto px-xl pb-2xl pt-xl flex flex-col gap-lg">
+        <div class="max-w-xl flex flex-col gap-md">
+          <span class="font-label text-label-lg text-primary tracking-tight" data-design-text-token="label-lg">세계는 이제 AI 시대</span>
+          <h1 class="font-headline text-headline-lg text-on-navy text-balance" data-design-text-token="headline-lg">
+            서울 AI 3대 강국의 미래를 열다.<br>
+            서울 AI재단과 함께합니다.
+          </h1>
+          <p class="font-body text-body-md text-gray-200 text-pretty" data-design-text-token="body-md">
+            서울시의 AI 행정, 시민 교육, 스마트시티,<br>
+            기업 생태계를 운영하는 공공기관
+          </p>
+          <div class="pt-xs">
+            <button type="button" class="px-lg py-sm rounded-md bg-navy/70 border border-on-navy/60 text-on-navy font-label text-label-md hover:bg-surface/15 transition-colors duration-state-change">
+              <span data-design-text-token="label-md">교육·배움터 신청</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- Bottom-left Hero Controls -->
+        <div class="flex items-center gap-md pt-sm">
+          <div class="flex items-center gap-xs" role="tablist" aria-label="히어로 배너 슬라이드">
+            <button type="button" class="h-1.5 w-6 rounded-full bg-surface" aria-label="1번 슬라이드"></button>
+            <button type="button" class="h-1.5 w-1.5 rounded-full bg-surface/40" aria-label="2번 슬라이드"></button>
+            <button type="button" class="h-1.5 w-1.5 rounded-full bg-surface/40" aria-label="3번 슬라이드"></button>
+          </div>
+          <div class="flex items-center gap-sm text-on-navy/90">
+            <button type="button" class="w-7 h-7 rounded-full hover:bg-surface/10 flex items-center justify-center" aria-label="이전 슬라이드">
+              <span class="material-symbols-outlined text-[18px]">chevron_left</span>
+            </button>
+            <button type="button" class="w-7 h-7 rounded-full hover:bg-surface/10 flex items-center justify-center" aria-label="일시정지">
+              <span class="material-symbols-outlined text-[16px]">pause</span>
+            </button>
+            <button type="button" class="w-7 h-7 rounded-full hover:bg-surface/10 flex items-center justify-center" aria-label="다음 슬라이드">
+              <span class="material-symbols-outlined text-[18px]">chevron_right</span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. Overlapping Floating Quick-Service Bar -->
+    <div class="w-full max-w-[1200px] mx-auto px-xl -mt-12 relative z-20">
+      <div class="w-full bg-surface rounded-2xl border border-outline shadow-lg px-md py-lg flex items-center justify-between gap-sm">
+        <button type="button" class="w-8 h-8 rounded-full hover:bg-gray-50 text-gray-500 flex items-center justify-center shrink-0" aria-label="이전 서비스">
+          <span class="material-symbols-outlined text-[20px]">chevron_left</span>
+        </button>
+
+        <div class="flex-1 grid grid-cols-8 gap-sm items-start">
+          <a href="#" class="flex flex-col items-center gap-sm text-center group">
+            <div class="w-12 h-12 rounded-2xl bg-primary-tint flex items-center justify-center group-hover:scale-105 transition-transform duration-state-change">
+              <span class="material-symbols-outlined text-primary-deep text-[24px]">apartment</span>
+            </div>
+            <span class="font-label text-label-sm text-gray-900" data-design-text-token="label-sm">기관 소개</span>
+          </a>
+
+          <a href="#" class="flex flex-col items-center gap-sm text-center group">
+            <div class="w-12 h-12 rounded-2xl bg-primary-tint flex items-center justify-center group-hover:scale-105 transition-transform duration-state-change">
+              <span class="material-symbols-outlined text-primary text-[24px]">badge</span>
+            </div>
+            <span class="font-label text-label-sm text-gray-900" data-design-text-token="label-sm">채용공고</span>
+          </a>
+
+          <a href="#" class="flex flex-col items-center gap-sm text-center group">
+            <div class="w-12 h-12 rounded-2xl bg-success-container flex items-center justify-center group-hover:scale-105 transition-transform duration-state-change">
+              <span class="material-symbols-outlined text-success text-[24px]">gavel</span>
+            </div>
+            <span class="font-label text-label-sm text-gray-900" data-design-text-token="label-sm">입찰공고</span>
+          </a>
+
+          <a href="#" class="flex flex-col items-center gap-sm text-center group">
+            <div class="w-12 h-12 rounded-2xl bg-primary-tint flex items-center justify-center group-hover:scale-105 transition-transform duration-state-change">
+              <span class="material-symbols-outlined text-navy text-[24px]">menu_book</span>
+            </div>
+            <span class="font-label text-label-sm text-gray-900" data-design-text-token="label-sm">연구보고서</span>
+          </a>
+
+          <a href="#" class="flex flex-col items-center gap-sm text-center group">
+            <div class="w-12 h-12 rounded-2xl bg-primary-tint flex items-center justify-center group-hover:scale-105 transition-transform duration-state-change">
+              <span class="material-symbols-outlined text-primary-deep text-[24px]">campaign</span>
+            </div>
+            <span class="font-label text-label-sm text-gray-900" data-design-text-token="label-sm">언론보도</span>
+          </a>
+
+          <a href="#" class="flex flex-col items-center gap-sm text-center group">
+            <div class="w-12 h-12 rounded-2xl bg-primary-tint flex items-center justify-center group-hover:scale-105 transition-transform duration-state-change">
+              <span class="material-symbols-outlined text-primary text-[24px]">location_on</span>
+            </div>
+            <span class="font-label text-label-sm text-gray-900" data-design-text-token="label-sm">오시는길</span>
+          </a>
+
+          <a href="#" class="flex flex-col items-center gap-sm text-center group">
+            <div class="w-12 h-12 rounded-2xl bg-primary-tint flex items-center justify-center group-hover:scale-105 transition-transform duration-state-change">
+              <span class="material-symbols-outlined text-navy text-[24px]">location_city</span>
+            </div>
+            <span class="font-label text-label-sm text-gray-900 leading-tight" data-design-text-token="label-sm">서울AI<br>스마트시티센터</span>
+          </a>
+
+          <a href="#" class="flex flex-col items-center gap-sm text-center group">
+            <div class="w-12 h-12 rounded-2xl bg-warning-container flex items-center justify-center group-hover:scale-105 transition-transform duration-state-change">
+              <span class="material-symbols-outlined text-warning text-[24px]">cast_for_education</span>
+            </div>
+            <span class="font-label text-label-sm text-gray-900 leading-tight" data-design-text-token="label-sm">서울AI<br>에듀테크</span>
+          </a>
+        </div>
+
+        <button type="button" class="w-8 h-8 rounded-full hover:bg-gray-50 text-gray-500 flex items-center justify-center shrink-0" aria-label="다음 서비스">
+          <span class="material-symbols-outlined text-[20px]">chevron_right</span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Main Page Content -->
+    <main class="w-full max-w-[1200px] mx-auto px-xl py-2xl flex flex-col gap-2xl flex-1">
+
+      <!-- 5. 서울AI재단 소식 -->
+      <section class="flex flex-col gap-md">
+        <div class="flex items-center justify-between gap-md">
+          <div class="flex items-baseline gap-lg">
+            <h2 class="font-headline text-headline-md text-gray-900" data-design-text-token="headline-md">서울AI재단 소식</h2>
+            <div class="flex items-center gap-md" role="tablist" aria-label="소식 카테고리">
+              <button type="button" class="font-label text-label-md text-gray-900 underline underline-offset-4" data-design-text-token="label-md">전체</button>
+              <button type="button" class="font-label text-label-md text-gray-500 hover:text-gray-900" data-design-text-token="label-md">행사교육</button>
+              <button type="button" class="font-label text-label-md text-gray-500 hover:text-gray-900" data-design-text-token="label-md">사업공고</button>
+              <button type="button" class="font-label text-label-md text-gray-500 hover:text-gray-900" data-design-text-token="label-md">채용공고</button>
+            </div>
+          </div>
+          <a href="#" class="inline-flex items-center gap-xs font-label text-label-sm text-gray-700 hover:text-navy" data-design-text-token="label-sm">
+            <span>전체보기</span>
+            <span class="material-symbols-outlined text-[16px]">arrow_forward</span>
+          </a>
+        </div>
+
+        <div class="grid grid-cols-3 gap-lg items-stretch">
+          <article class="h-full bg-surface border border-outline rounded-xl p-lg flex flex-col justify-between gap-md shadow-sm hover:border-primary transition-colors duration-state-change">
+            <div class="flex flex-col gap-sm">
+              <div class="flex items-center justify-between gap-sm">
+                <span class="inline-flex items-center gap-xs px-sm py-xs rounded-full bg-primary-tint text-navy font-label text-label-sm">
+                  <span class="w-1.5 h-1.5 rounded-full bg-primary"></span>
+                  <span data-design-text-token="label-sm">모집 중</span>
+                </span>
+                <span class="font-label text-label-sm text-gray-700" data-design-text-token="label-sm">사업공고</span>
+              </div>
+              <h3 class="font-headline text-headline-sm text-gray-900" data-design-text-token="headline-sm">2026년 서울시 공공데이터 기반 AI 서비스 실증 지원사업 공모</h3>
+              <p class="font-body text-body-sm text-gray-500" data-design-text-token="body-sm">공공 현안 해결형 AI 솔루션 보유 기업 대상 실증 지원사업 공모 안내</p>
+            </div>
+            <div class="pt-md border-t border-outline flex items-center justify-between">
+              <span class="font-caption text-caption text-gray-700 tabular-nums" data-design-text-token="caption">~ 2026.12.22</span>
+              <span class="material-symbols-outlined text-gray-700 text-[18px]">chevron_right</span>
+            </div>
+          </article>
+
+          <article class="h-full bg-surface border border-outline rounded-xl p-lg flex flex-col justify-between gap-md shadow-sm hover:border-primary transition-colors duration-state-change">
+            <div class="flex flex-col gap-sm">
+              <div class="flex items-center justify-between gap-sm">
+                <span class="inline-flex items-center gap-xs px-sm py-xs rounded-full bg-warning-container text-on-warning-container font-label text-label-sm">
+                  <span class="w-1.5 h-1.5 rounded-full bg-warning"></span>
+                  <span data-design-text-token="label-sm">마감 임박 D-3</span>
+                </span>
+                <span class="font-label text-label-sm text-gray-700" data-design-text-token="label-sm">행사교육</span>
+              </div>
+              <h3 class="font-headline text-headline-sm text-gray-900" data-design-text-token="headline-sm">2026 동계 서울 청년 AI 아카데미 집중과정 교육생 모집</h3>
+              <p class="font-body text-body-sm text-gray-500" data-design-text-token="body-sm">생성형 AI 모델링 및 데이터 엔지니어링 집중 실무 교육 과정 안내</p>
+            </div>
+            <div class="pt-md border-t border-outline flex items-center justify-between">
+              <span class="font-caption text-caption text-gray-700 tabular-nums" data-design-text-token="caption">~ 2026.12.19</span>
+              <span class="material-symbols-outlined text-gray-700 text-[18px]">chevron_right</span>
+            </div>
+          </article>
+
+          <article class="h-full bg-surface border border-outline rounded-xl p-lg flex flex-col justify-between gap-md shadow-sm hover:border-primary transition-colors duration-state-change">
+            <div class="flex flex-col gap-sm">
+              <div class="flex items-center justify-between gap-sm">
+                <span class="inline-flex items-center gap-xs px-sm py-xs rounded-full bg-gray-50 border border-outline text-gray-700 font-label text-label-sm">
+                  <span class="w-1.5 h-1.5 rounded-full bg-gray-500"></span>
+                  <span data-design-text-token="label-sm">접수 예정</span>
+                </span>
+                <span class="font-label text-label-sm text-gray-700" data-design-text-token="label-sm">사업공고</span>
+              </div>
+              <h3 class="font-headline text-headline-sm text-gray-900" data-design-text-token="headline-sm">서울AI허브 하반기 신규 입주기업 최종 선정 결과 안내</h3>
+              <p class="font-body text-body-sm text-gray-500 text-balance" data-design-text-token="body-sm">유망 AI 스타트업 18개사 선정 및 입주 오리엔테이션 공지</p>
+            </div>
+            <div class="pt-md border-t border-outline flex items-center justify-between">
+              <span class="font-caption text-caption text-gray-700 tabular-nums" data-design-text-token="caption">~ 2026.12.10</span>
+              <span class="material-symbols-outlined text-gray-700 text-[18px]">chevron_right</span>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- 6. 4대 핵심 사업 -->
+      <section class="flex flex-col gap-md">
+        <div class="flex items-center justify-between">
+          <h2 class="font-headline text-headline-md text-gray-900" data-design-text-token="headline-md">4대 핵심 사업</h2>
+          <a href="#" class="inline-flex items-center gap-xs font-label text-label-sm text-gray-700 hover:text-navy" data-design-text-token="label-sm">
+            <span>전체보기</span>
+            <span class="material-symbols-outlined text-[16px]">arrow_forward</span>
+          </a>
+        </div>
+
+        <div class="grid grid-cols-4 gap-md items-stretch">
+          <div class="h-full bg-gray-50 border border-outline rounded-xl p-lg flex flex-col justify-between gap-lg">
+            <div class="flex flex-col gap-sm">
+              <div class="flex items-start justify-between gap-sm">
+                <div class="flex flex-col">
+                  <span class="font-label text-label-sm text-navy" data-design-text-token="label-sm">서울시 및 자치구</span>
+                  <h3 class="font-headline text-headline-sm text-gray-900" data-design-text-token="headline-sm">AI행정혁신</h3>
+                </div>
+                <div class="w-9 h-9 rounded-lg bg-primary-tint flex items-center justify-center shrink-0">
+                  <span class="material-symbols-outlined text-navy text-[20px]">account_balance</span>
+                </div>
+              </div>
+              <p class="font-body text-body-sm text-gray-500 text-pretty" data-design-text-token="body-sm">공공 행정 업무 자동화와 데이터 기반 정책 모델을 보급합니다.</p>
+            </div>
+            <div class="flex items-baseline justify-end gap-xs pt-sm">
+              <span class="font-caption text-caption text-gray-500" data-design-text-token="caption">실증 과제</span>
+              <span class="font-headline text-headline-sm text-gray-900 tabular-nums" data-design-text-token="headline-sm">42건</span>
+            </div>
+          </div>
+
+          <div class="h-full bg-gray-50 border border-outline rounded-xl p-lg flex flex-col justify-between gap-lg">
+            <div class="flex flex-col gap-sm">
+              <div class="flex items-start justify-between gap-sm">
+                <div class="flex flex-col">
+                  <span class="font-label text-label-sm text-navy" data-design-text-token="label-sm">전 세대 서울 시민</span>
+                  <h3 class="font-headline text-headline-sm text-gray-900" data-design-text-token="headline-sm">시민 AI 동행</h3>
+                </div>
+                <div class="w-9 h-9 rounded-lg bg-primary-tint flex items-center justify-center shrink-0">
+                  <span class="material-symbols-outlined text-navy text-[20px]">groups</span>
+                </div>
+              </div>
+              <p class="font-body text-body-sm text-gray-500 text-pretty" data-design-text-token="body-sm">디지털배움터와 찾아가는 AI 체험 교육을 운영합니다.</p>
+            </div>
+            <div class="flex items-baseline justify-end gap-xs pt-sm">
+              <span class="font-caption text-caption text-gray-500" data-design-text-token="caption">연간 수료</span>
+              <span class="font-headline text-headline-sm text-gray-900 tabular-nums" data-design-text-token="headline-sm">18,500명</span>
+            </div>
+          </div>
+
+          <div class="h-full bg-gray-50 border border-outline rounded-xl p-lg flex flex-col justify-between gap-lg">
+            <div class="flex flex-col gap-sm">
+              <div class="flex items-start justify-between gap-sm">
+                <div class="flex flex-col">
+                  <span class="font-label text-label-sm text-navy" data-design-text-token="label-sm">글로벌 도시·기관</span>
+                  <h3 class="font-headline text-headline-sm text-gray-900" data-design-text-token="headline-sm">스마트시티 글로벌</h3>
+                </div>
+                <div class="w-9 h-9 rounded-lg bg-primary-tint flex items-center justify-center shrink-0">
+                  <span class="material-symbols-outlined text-navy text-[20px]">public</span>
+                </div>
+              </div>
+              <p class="font-body text-body-sm text-gray-500 text-pretty" data-design-text-token="body-sm">SLW와 국제 AI 도시 네트워크로 서울 모델을 확산합니다.</p>
+            </div>
+            <div class="flex items-baseline justify-end gap-xs pt-sm">
+              <span class="font-caption text-caption text-gray-500" data-design-text-token="caption">협력 도시</span>
+              <span class="font-headline text-headline-sm text-gray-900 tabular-nums" data-design-text-token="headline-sm">28개국</span>
+            </div>
+          </div>
+
+          <div class="h-full bg-gray-50 border border-outline rounded-xl p-lg flex flex-col justify-between gap-lg">
+            <div class="flex flex-col gap-sm">
+              <div class="flex items-start justify-between gap-sm">
+                <div class="flex flex-col">
+                  <span class="font-label text-label-sm text-success" data-design-text-token="label-sm">AI 기업·스타트업</span>
+                  <h3 class="font-headline text-headline-sm text-gray-900" data-design-text-token="headline-sm">AI 생태계</h3>
+                </div>
+                <div class="w-9 h-9 rounded-lg bg-success-container flex items-center justify-center shrink-0">
+                  <span class="material-symbols-outlined text-success text-[20px]">rocket_launch</span>
+                </div>
+              </div>
+              <p class="font-body text-body-sm text-gray-500 text-pretty" data-design-text-token="body-sm">실증 테스트베드와 연구 인프라를 개방해 성장을 지원합니다.</p>
+            </div>
+            <div class="flex items-baseline justify-end gap-xs pt-sm">
+              <span class="font-caption text-caption text-gray-500" data-design-text-token="caption">지원 기업</span>
+              <span class="font-headline text-headline-sm text-gray-900 tabular-nums" data-design-text-token="headline-sm">160개사</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 7. 알림판 -->
+      <section class="flex flex-col gap-md">
+        <div class="flex items-center justify-between">
+          <h2 class="font-headline text-headline-md text-gray-900" data-design-text-token="headline-md">알림판</h2>
+          <div class="flex items-center gap-sm">
+            <span class="font-mono text-mono-sm text-gray-700 tabular-nums pr-xs" data-design-text-token="mono-sm">1 / 2</span>
+            <button type="button" class="w-8 h-8 rounded-full border border-outline bg-surface text-gray-700 hover:border-primary flex items-center justify-center" aria-label="알림판 일시정지">
+              <span class="material-symbols-outlined text-[16px]">pause</span>
+            </button>
+            <button type="button" class="w-8 h-8 rounded-full border border-outline bg-surface text-gray-700 hover:border-primary flex items-center justify-center" aria-label="이전 알림판">
+              <span class="material-symbols-outlined text-[18px]">chevron_left</span>
+            </button>
+            <button type="button" class="w-8 h-8 rounded-full border border-outline bg-surface text-gray-700 hover:border-primary flex items-center justify-center" aria-label="다음 알림판">
+              <span class="material-symbols-outlined text-[18px]">chevron_right</span>
+            </button>
+          </div>
+        </div>
+
+        <div class="grid grid-cols-3 gap-lg items-stretch">
+          <a href="#" class="h-full rounded-xl bg-primary-tint border border-outline p-lg flex flex-col justify-between gap-md min-h-[190px] relative overflow-hidden group">
+            <div class="relative z-10 max-w-[70%] flex flex-col gap-xs">
+              <span class="font-label text-label-sm text-navy" data-design-text-token="label-sm">서울 안전 누리</span>
+              <h3 class="font-headline text-headline-sm text-gray-900 text-balance" data-design-text-token="headline-sm">서울시의 재난·안전 정보 공식 통합 포털</h3>
+            </div>
+            <div class="w-24 h-24 rounded-2xl bg-surface/80 border border-primary/20 shadow-sm self-end flex items-center justify-center group-hover:scale-105 transition-transform duration-state-change">
+              <span class="material-symbols-outlined text-primary-deep text-[48px]">shield</span>
+            </div>
+          </a>
+
+          <a href="#" class="h-full rounded-xl bg-success-container border border-outline p-lg flex flex-col justify-between gap-md min-h-[190px] relative overflow-hidden group">
+            <div class="relative z-10 max-w-[70%] flex flex-col gap-xs">
+              <span class="font-label text-label-sm text-success" data-design-text-token="label-sm">서울 데이터 허브</span>
+              <h3 class="font-headline text-headline-sm text-gray-900 text-balance" data-design-text-token="headline-sm">자연어 기반 공공데이터 서비스</h3>
+            </div>
+            <div class="w-24 h-24 rounded-2xl bg-surface/80 border border-success/20 shadow-sm self-end flex items-center justify-center group-hover:scale-105 transition-transform duration-state-change">
+              <span class="material-symbols-outlined text-success text-[48px]">query_stats</span>
+            </div>
+          </a>
+
+          <a href="#" class="h-full rounded-xl bg-gray-50 border border-outline p-lg flex flex-col justify-between gap-md min-h-[190px] relative overflow-hidden group">
+            <div class="relative z-10 max-w-[70%] flex flex-col gap-xs">
+              <span class="font-label text-label-sm text-navy" data-design-text-token="label-sm">서울 AI 에듀테크</span>
+              <h3 class="font-headline text-headline-sm text-gray-900 text-balance" data-design-text-token="headline-sm">다 함께 누리는 디지털 세상 행복한 동행의 첫걸음</h3>
+            </div>
+            <div class="w-24 h-24 rounded-2xl bg-surface border border-outline shadow-sm self-end flex items-center justify-center group-hover:scale-105 transition-transform duration-state-change">
+              <span class="material-symbols-outlined text-navy text-[48px]">lightbulb</span>
+            </div>
+          </a>
+        </div>
+      </section>
+
+      <!-- 8. 공지사항 | 보도자료 -->
+      <section class="grid grid-cols-2 gap-2xl pt-sm">
+        <!-- 공지사항 -->
+        <div class="flex flex-col gap-md">
+          <div class="flex items-center justify-between pb-sm border-b border-outline">
+            <h2 class="font-headline text-headline-md text-gray-900" data-design-text-token="headline-md">공지사항</h2>
+            <a href="#" class="inline-flex items-center gap-xs font-label text-label-sm text-gray-700 hover:text-navy" data-design-text-token="label-sm">
+              <span>전체보기</span>
+              <span class="material-symbols-outlined text-[16px]">arrow_forward</span>
+            </a>
+          </div>
+          <ul class="flex flex-col divide-y divide-outline">
+            <li>
+              <a href="#" class="py-sm flex items-center justify-between gap-md hover:text-primary transition-colors duration-state-change">
+                <span class="font-body text-body-sm text-gray-900 truncate" data-design-text-token="body-sm">「2026년도 AI시민체험 행사 운영 용역」 제안서 평가위원(후보...</span>
+                <span class="font-caption text-caption text-gray-500 tabular-nums shrink-0" data-design-text-token="caption">2026-08-25</span>
+              </a>
+            </li>
+            <li>
+              <a href="#" class="py-sm flex items-center justify-between gap-md hover:text-primary transition-colors duration-state-change">
+                <span class="font-body text-body-sm text-gray-900 truncate" data-design-text-token="body-sm">2026년도 「출연기관 고객만족도 조사」 관련 서비스 이용자 만족도 측정을...</span>
+                <span class="font-caption text-caption text-gray-500 tabular-nums shrink-0" data-design-text-token="caption">2026-06-22</span>
+              </a>
+            </li>
+            <li>
+              <a href="#" class="py-sm flex items-center justify-between gap-md hover:text-primary transition-colors duration-state-change">
+                <span class="font-body text-body-sm text-gray-900 truncate" data-design-text-token="body-sm">「2026년 서울스마트시티센터 AI 교육 프로그램 운영 용역」 제안서 평가...</span>
+                <span class="font-caption text-caption text-gray-500 tabular-nums shrink-0" data-design-text-token="caption">2026-05-13</span>
+              </a>
+            </li>
+            <li>
+              <a href="#" class="py-sm flex items-center justify-between gap-md hover:text-primary transition-colors duration-state-change">
+                <span class="font-body text-body-sm text-gray-900 truncate" data-design-text-token="body-sm">2026년 서울특별시 AI디지털배움터 교육 운영 용역 기준단가 안내</span>
+                <span class="font-caption text-caption text-gray-500 tabular-nums shrink-0" data-design-text-token="caption">2026-02-25</span>
+              </a>
+            </li>
+          </ul>
+        </div>
+
+        <!-- 보도자료 -->
+        <div class="flex flex-col gap-md">
+          <div class="flex items-center justify-between pb-sm border-b border-outline">
+            <h2 class="font-headline text-headline-md text-gray-900" data-design-text-token="headline-md">보도자료</h2>
+            <a href="#" class="inline-flex items-center gap-xs font-label text-label-sm text-gray-700 hover:text-navy" data-design-text-token="label-sm">
+              <span>전체보기</span>
+              <span class="material-symbols-outlined text-[16px]">arrow_forward</span>
+            </a>
+          </div>
+          <ul class="flex flex-col divide-y divide-outline">
+            <li>
+              <a href="#" class="py-sm flex items-center justify-between gap-md hover:text-primary transition-colors duration-state-change">
+                <span class="font-body text-body-sm text-gray-900 truncate" data-design-text-token="body-sm">서울AI디지털배움터, 시민과 함께한 2026 AI 교육 성과 공유...</span>
+                <span class="font-caption text-caption text-gray-500 tabular-nums shrink-0" data-design-text-token="caption">2026-03-21</span>
+              </a>
+            </li>
+            <li>
+              <a href="#" class="py-sm flex items-center justify-between gap-md hover:text-primary transition-colors duration-state-change">
+                <span class="font-body text-body-sm text-gray-900 truncate" data-design-text-token="body-sm">일도 육아도 포기하지 않는 일터, 서울AI재단, 가족친화인증 재...</span>
+                <span class="font-caption text-caption text-gray-500 tabular-nums shrink-0" data-design-text-token="caption">2026-03-06</span>
+              </a>
+            </li>
+            <li>
+              <a href="#" class="py-sm flex items-center justify-between gap-md hover:text-primary transition-colors duration-state-change">
+                <span class="font-body text-body-sm text-gray-900 truncate" data-design-text-token="body-sm">98세도 AI·디지털 배움에 도전... 서울AI재단 &#39;AI탐험대 어디나지...</span>
+                <span class="font-caption text-caption text-gray-500 tabular-nums shrink-0" data-design-text-token="caption">2026-02-25</span>
+              </a>
+            </li>
+            <li>
+              <a href="#" class="py-sm flex items-center justify-between gap-md hover:text-primary transition-colors duration-state-change">
+                <span class="font-body text-body-sm text-gray-900 truncate" data-design-text-token="body-sm">67개국 찾는 서울 AI 행정, 서울AI재단, 글로벌 협력 강화</span>
+                <span class="font-caption text-caption text-gray-500 tabular-nums shrink-0" data-design-text-token="caption">2026-02-13</span>
+              </a>
+            </li>
+          </ul>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- 9. Light Gray Footer -->
+    <footer class="w-full bg-gray-50 border-t border-outline px-xl py-xl">
+      <div class="max-w-[1200px] mx-auto flex flex-col gap-lg">
+        <div class="flex items-center justify-between gap-lg">
+          <div class="flex items-center gap-sm">
+            <svg class="h-7 w-auto shrink-0" viewBox="0 0 88 38" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <path d="M2 10.5C2 5.2 5.8 2 11.4 2C16.8 2 20.2 5.1 20.2 10.1H14.1C14.1 8.1 13 7 11.3 7C9.6 7 8.5 8 8.5 9.6C8.5 11.3 9.8 12.2 12.9 13.4C17.9 15.3 20.6 17.8 20.6 23.1C20.6 29.2 16.5 32.8 10.9 32.8C5.1 32.8 1.5 29.1 1.5 23.3H7.7C7.7 26.2 9 27.6 11.1 27.6C13.1 27.6 14.2 26.4 14.2 24.4C14.2 22.3 13 21.2 9.7 19.9C4.7 18 2 15.6 2 10.5Z" fill="#374151"></path>
+              <path d="M29.8 2.4H37.8L45.2 32.4H38.5L37.1 25.8H30.3L28.9 32.4H22.4L29.8 2.4ZM31.3 20.6H36.1L33.7 9.4L31.3 20.6Z" fill="#374151"></path>
+              <rect x="48.2" y="2.4" width="6.8" height="30" fill="#374151"></rect>
+              <path d="M58.8 2.4H75.2V8H65.6V14.5H73.8V20H65.6V32.4H58.8V2.4Z" fill="#374151"></path>
+            </svg>
+            <div class="flex flex-col leading-none">
+              <span class="font-headline text-headline-sm text-gray-700 tracking-tight leading-none" data-design-text-token="headline-sm">서울AI재단</span>
+              <span class="font-caption text-[11px] font-medium text-gray-500 tracking-tight leading-tight mt-0.5">Seoul AI Foundation</span>
+            </div>
+          </div>
+
+          <div class="flex items-center gap-sm">
+            <span class="font-label text-label-sm text-gray-700" data-design-text-token="label-sm">관련 누리집</span>
+            <select aria-label="관련 누리집 선택" class="w-48 px-md py-xs rounded-md border border-outline-strong bg-surface text-body-sm text-gray-900">
+              <option>서울AI 에듀테크</option>
+              <option>서울AI 스마트시티센터</option>
+              <option>스마트라이프위크</option>
+              <option>서울특별시</option>
+            </select>
+            <button type="button" class="px-md py-xs rounded-md bg-gray-900 text-on-navy font-label text-label-sm hover:opacity-90">
+              <span data-design-text-token="label-sm">이동</span>
+            </button>
+          </div>
+        </div>
+
+        <div class="flex flex-col gap-xs font-caption text-caption text-gray-500 tabular-nums">
+          <p data-design-text-token="caption">우)03909 서울특별시 마포구 매봉산로31 에스플렉스센터 스마티움 16층</p>
+          <p data-design-text-token="caption">TEL : 02-570-4600</p>
+          <p data-design-text-token="caption">FAX : 02-570-4605</p>
+        </div>
+
+        <div class="pt-md border-t border-outline flex items-center justify-between gap-md">
+          <div class="flex items-center gap-lg font-caption text-caption text-gray-700">
+            <a href="#" class="font-label text-label-sm text-gray-900 hover:underline" data-design-text-token="label-sm">개인정보처리방침</a>
+            <a href="#" class="hover:text-gray-900" data-design-text-token="caption">기관소개</a>
+            <a href="#" class="hover:text-gray-900" data-design-text-token="caption">오시는길</a>
+          </div>
+
+          <div class="flex items-center gap-md">
+            <p class="font-caption text-caption text-gray-500" data-design-text-token="caption">Copyright © 서울AI재단. All rights reserved.</p>
+            <div class="flex items-center gap-xs">
+              <a href="#" aria-label="블로그" class="w-8 h-8 rounded-full bg-gray-200 text-gray-700 hover:bg-gray-900 hover:text-on-navy flex items-center justify-center transition-colors duration-state-change">
+                <span class="material-symbols-outlined text-[16px]">article</span>
+              </a>
+              <a href="#" aria-label="페이스북" class="w-8 h-8 rounded-full bg-gray-200 text-gray-700 hover:bg-gray-900 hover:text-on-navy flex items-center justify-center transition-colors duration-state-change">
+                <span class="material-symbols-outlined text-[16px]">public</span>
+              </a>
+              <a href="#" aria-label="유튜브" class="w-8 h-8 rounded-full bg-gray-200 text-gray-700 hover:bg-gray-900 hover:text-on-navy flex items-center justify-center transition-colors duration-state-change">
+                <span class="material-symbols-outlined text-[16px]">smart_display</span>
+              </a>
+              <a href="#" aria-label="인스타그램" class="w-8 h-8 rounded-full bg-gray-200 text-gray-700 hover:bg-gray-900 hover:text-on-navy flex items-center justify-center transition-colors duration-state-change">
+                <span class="material-symbols-outlined text-[16px]">photo_camera</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+  </div>
+
+
+</body></html>
